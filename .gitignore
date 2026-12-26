@@ -1,0 +1,21 @@
+# Made by scripts/create.mjs, and never kept.
+/generated/
+
+# What a run recorded and found.
+/results/
+
+# What a build or an editor leaves behind.
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+node_modules/
+
+# Keys. Nothing here is signed with one of its own.
+*.jks
+*.keystore
+*.p12
+.env

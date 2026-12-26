@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The styles of the rows. One that a single row uses has the name of its section. -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- The first line of a list row with two lines, and the quiet line under it. -->
+    <style name="Widget.App.Scr.Headline" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAlignment">viewStart</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodyLarge</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="Widget.App.Scr.Supporting" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAlignment">viewStart</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodyMedium</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <!-- A bar shown on its own in the page: as wide as the page, as tall as an action bar. -->
+    <style name="Widget.App.Nav.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">?attr/actionBarSize</item>
+        <item name="navigationIconTint">?attr/colorOnSurface</item>
+    </style>
+
+    <!-- A row of buttons that wraps to a second line when the page is narrow: FlowRow in the
+         Compose section. -->
+    <style name="Widget.App.Btn.Flow" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="flexWrap">wrap</item>
+        <item name="alignItems">center</item>
+        <item name="showDivider">middle</item>
+        <item name="dividerDrawable">@drawable/btn_gap</item>
+    </style>
+
+    <!-- A wrapping row of tiles: FlowRow in the Compose section. -->
+    <style name="Widget.App.Gfx.Tiles" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">4dp</item>
+        <item name="flexWrap">wrap</item>
+        <item name="alignItems">flex_start</item>
+    </style>
+
+    <!-- One sample of a row that compares many variants: the sample, and its name under it. -->
+    <style name="Widget.App.Gfx.Tile" parent="">
+        <item name="android:layout_width">96dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginEnd">12dp</item>
+        <item name="android:layout_marginBottom">12dp</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:gravity">center_horizontal</item>
+    </style>
+
+    <!-- The name under a sample. -->
+    <style name="Widget.App.Gfx.Label" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">4dp</item>
+        <item name="android:gravity">center_horizontal</item>
+        <item name="android:textAppearance">?attr/textAppearanceLabelSmall</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <!-- The sample of a tile. Every size takes 96 dp with its margins, so the names line up. -->
+    <style name="Widget.App.Gfx.Sample" parent="">
+        <item name="android:layout_width">72dp</item>
+        <item name="android:layout_height">72dp</item>
+        <item name="android:layout_margin">12dp</item>
+    </style>
+
+    <style name="Widget.App.Gfx.Sample.Full">
+        <item name="android:layout_width">96dp</item>
+        <item name="android:layout_height">96dp</item>
+        <item name="android:layout_margin">0dp</item>
+    </style>
+
+    <!-- A sample that is lower than it is wide: 96 by 64 dp. -->
+    <style name="Widget.App.Gfx.Sample.Low">
+        <item name="android:layout_width">96dp</item>
+        <item name="android:layout_height">64dp</item>
+        <item name="android:layout_margin">0dp</item>
+    </style>
+
+    <!-- The small label that shows a section code or an element ID. -->
+    <style name="Widget.App.CodeChip" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_code_chip</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:paddingTop">3dp</item>
+        <item name="android:paddingBottom">3dp</item>
+        <item name="android:textAppearance">?attr/textAppearanceLabelSmall</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textColor">?attr/colorOnPrimary</item>
+    </style>
+
+    <!-- A quiet caption above a sample, saying which variant it shows. -->
+    <style name="Widget.App.Caption" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">2dp</item>
+        <item name="android:textAlignment">viewStart</item>
+        <item name="android:textAppearance">?attr/textAppearanceLabelSmall</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <!-- The line under a row's buttons that says what happened, such as "AlertDialog: Remove". -->
+    <style name="Widget.App.Result" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:textAlignment">viewStart</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodySmall</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <!-- The caption and the result line of the catalog. Here both start at the start edge when the
+         screen runs right to left, also when they are several lines long. -->
+    <style name="Widget.App.Sel.Caption" parent="Widget.App.Caption">
+        <item name="android:textAlignment">viewStart</item>
+    </style>
+
+    <!-- A line of samples side by side, such as off, on, disabled off, disabled on. -->
+    <style name="Widget.App.Sel.Line" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+
+    <!-- A control with nothing beside it: as big as it needs to be. -->
+    <style name="Widget.App.Sel.Bare" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <!-- A row that toggles the bare control in it: the control and a separate text. -->
+    <style name="Widget.App.Sel.ToggleRow" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <!-- The text of such a row. -->
+    <style name="Widget.App.Sel.ToggleRowText" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_marginStart">8dp</item>
+        <item name="android:textAlignment">viewStart</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodyMedium</item>
+    </style>
+
+    <!-- A row of samples that wraps to a second line when the page is narrow: FlowRow in the
+         Compose section. -->
+    <style name="Widget.App.Srf.Flow" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="flexWrap">wrap</item>
+        <item name="alignItems">center</item>
+        <item name="showDivider">middle</item>
+        <item name="dividerDrawable">@drawable/srf_gap</item>
+    </style>
+
+    <!-- The same row with room around it, so the shadows of its samples are not cut off. -->
+    <style name="Widget.App.Srf.Flow.Shadows">
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingTop">4dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingBottom">28dp</item>
+        <item name="android:clipToPadding">false</item>
+    </style>
+
+    <!-- One small labelled surface, so a row can compare several variants: Swatch in the
+         Compose section. -->
+    <style name="Widget.App.Srf.Swatch" parent="">
+        <item name="android:layout_width">96dp</item>
+        <item name="android:layout_height">64dp</item>
+        <item name="shapeAppearance">?attr/shapeAppearanceCornerSmall</item>
+    </style>
+
+    <style name="Widget.App.Srf.SwatchLabel" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textAppearance">?attr/textAppearanceLabelMedium</item>
+    </style>
+
+    <!-- The two shapes of SRF-01 the theme does not have. -->
+    <style name="ShapeAppearance.App.Srf.Circle" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="ShapeAppearance.App.Srf.Cut" parent="">
+        <item name="cornerFamily">cut</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <!-- The shared caption and result line, starting at the start edge in both directions also
+         when they wrap. -->
+    <style name="Widget.App.Txt.Caption" parent="Widget.App.Caption">
+        <item name="android:textAlignment">viewStart</item>
+    </style>
+
+    <!-- One sample text: body text in the ordinary text color, as wide as its words. -->
+    <style name="Widget.App.Txt.Line" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodyLarge</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <!-- A sample text as wide as the row. It starts at the start edge in both directions. -->
+    <style name="Widget.App.Txt.Block" parent="Widget.App.Txt.Line">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:textAlignment">viewStart</item>
+    </style>
+
+    <!-- One line of the type scale (TXT-01). The text appearance alone sets how it looks. -->
+    <style name="Widget.App.Txt.Scale" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:textAlignment">viewStart</item>
+    </style>
+
+    <!-- TXT-04: the look a TextAppearanceSpan gives a part of a text. -->
+    <style name="TextAppearance.App.Txt.Span" parent="TextAppearance.App.TitleMedium">
+        <item name="android:textColor">?attr/colorTertiary</item>
+    </style>
+</resources>

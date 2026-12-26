@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The attributes of the views in ui/. -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- One catalog row: ElementView puts the row's ID, title and note above what it holds. -->
+    <declare-styleable name="ElementView">
+        <attr name="elementId" format="string" />
+        <attr name="elementTitle" format="string" />
+        <attr name="elementNote" format="string" />
+    </declare-styleable>
+
+    <!-- A colored block with a label. The tone picks one of four colors, as Block does in Compose. -->
+    <declare-styleable name="BlockView">
+        <attr name="tone" format="integer" />
+    </declare-styleable>
+
+    <!-- ShapeSurfaceLayout: a FrameLayout with a MaterialShapeDrawable behind it (SRF-01). The
+         shape and the stroke use the attribute names Material Components uses for them. -->
+    <declare-styleable name="ShapeSurfaceLayout">
+        <!-- The fill. A color state list makes a surface that follows its selected or checked state. -->
+        <attr name="srfColor" format="color" />
+        <!-- A height above the page. When set, SurfaceColors gives the fill for that height. -->
+        <attr name="srfTonalElevation" format="dimension" />
+        <attr name="shapeAppearance" />
+        <attr name="strokeWidth" />
+        <attr name="strokeColor" />
+        <!-- True for a surface that is toggled: it then says so to accessibility services. -->
+        <attr name="android:checkable" />
+        <attr name="android:checked" />
+    </declare-styleable>
+</resources>

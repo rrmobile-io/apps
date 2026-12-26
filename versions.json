@@ -1,0 +1,49 @@
+{
+  "sdk": {
+    "android": "0.2.1"
+  },
+  "devices": {
+    "android-24": { "size": "1080x2280", "density": 440 },
+    "android-37.1": { "size": "1080x2400", "density": 420 }
+  },
+  "apps": {
+    "android-compose-1.10": {
+      "template": "android-compose",
+      "like": "android-compose-1.13",
+      "compose": "1.10",
+      "composeBom": "2025.12.00",
+      "activity": "1.12.2",
+      "kotlin": "2.2.21",
+      "agp": "8.13.2",
+      "gradle": "8.13",
+      "gradleSha256": "20f1b1176237254a6fc204d8434196fa11a4cfb387567519c61556e8710aed78",
+      "java": 17,
+      "targetSdk": 36
+    },
+    "android-compose-1.13": {
+      "template": "android-compose",
+      "compose": "1.13",
+      "composeBom": "2026.12.00",
+      "activity": "1.13.0",
+      "kotlin": "2.5.0",
+      "agp": "9.5.3",
+      "gradle": "9.6.0",
+      "gradleSha256": "bbaeb2fef8710818cf0e261201dab964c572f92b942812df0c3620d62a529a01",
+      "java": 17,
+      "targetSdk": 37
+    },
+    "android-views": {
+      "template": "android-views",
+      "material": "1.14.0",
+      "appcompat": "1.8.0",
+      "recyclerview": "1.4.0",
+      "flexbox": "3.0.0",
+      "kotlin": "2.5.0",
+      "agp": "9.5.3",
+      "gradle": "9.6.0",
+      "gradleSha256": "bbaeb2fef8710818cf0e261201dab964c572f92b942812df0c3620d62a529a01",
+      "java": 17,
+      "targetSdk": 37
+    }
+  }
+}

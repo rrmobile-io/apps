@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- IDs that the code gives to views. -->
+<resources>
+    <item name="inp_01_icons_end" type="id" />
+    <item name="inp_01_clear_button" type="id" />
+</resources>

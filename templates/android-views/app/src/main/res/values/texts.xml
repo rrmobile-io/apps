@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Texts with tags, and one that is too long for a layout. -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- The long text of the section, the same as in the Compose section. -->
+    <string name="txt_long">The court sneaker returns in full-grain leather with a stitched cupsole, a padded collar and waxed cotton laces. Made in small batches, numbered by hand.</string>
+
+    <!-- A text with style tags: Android turns each tag into a span when it reads the resource (TXT-04). -->
+    <string name="txt_styled">From a string resource: <b>bold</b>, <i>italic</i> and <u>underlined</u> tags.</string>
+
+    <!-- The source of the text Html.fromHtml builds (TXT-04). -->
+    <string name="txt_html"><![CDATA[Built by Html.fromHtml: <b>bold</b>, <i>italic</i>, <u>underlined</u>, <s>struck through</s>, <big>big</big>, <small>small</small>, <tt>monospace</tt>, x<sup><small>2</small></sup> and H<sub><small>2</small></sub>O.<blockquote>A quoted paragraph.</blockquote><ul><li>First item</li><li>Second item</li></ul>]]></string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The same values as ui/Color.kt of the Compose app. -->
+<resources>
+    <color name="app_primary">#FFF3EEE7</color>
+    <color name="app_on_primary">#FF1A1917</color>
+    <color name="app_primary_container">#FF34312D</color>
+    <color name="app_on_primary_container">#FFF3EEE7</color>
+    <color name="app_inverse_primary">#FF121212</color>
+    <color name="app_secondary">#FFC9C3BA</color>
+    <color name="app_on_secondary">#FF2A2825</color>
+    <color name="app_secondary_container">#FF3A3733</color>
+    <color name="app_on_secondary_container">#FFE9E3DA</color>
+    <color name="app_tertiary">#FFFF7A52</color>
+    <color name="app_on_tertiary">#FF3A0F00</color>
+    <color name="app_tertiary_container">#FF7A2A10</color>
+    <color name="app_on_tertiary_container">#FFFFE1D6</color>
+    <color name="app_background">#FF0F0E0D</color>
+    <color name="app_on_background">#FFEDE8E1</color>
+    <color name="app_surface">#FF0F0E0D</color>
+    <color name="app_on_surface">#FFEDE8E1</color>
+    <color name="app_surface_variant">#FF3A3733</color>
+    <color name="app_on_surface_variant">#FFBEB8AF</color>
+    <color name="app_inverse_surface">#FFEDE8E1</color>
+    <color name="app_inverse_on_surface">#FF2B2927</color>
+    <color name="app_error">#FFF2B8B5</color>
+    <color name="app_on_error">#FF601410</color>
+    <color name="app_error_container">#FF8C1D18</color>
+    <color name="app_on_error_container">#FFF9DEDC</color>
+    <color name="app_outline">#FF8C867E</color>
+    <color name="app_outline_variant">#FF44403B</color>
+    <color name="app_surface_bright">#FF363330</color>
+    <color name="app_surface_dim">#FF0F0E0D</color>
+    <color name="app_surface_container_lowest">#FF0A0908</color>
+    <color name="app_surface_container_low">#FF171614</color>
+    <color name="app_surface_container">#FF1C1A18</color>
+    <color name="app_surface_container_high">#FF262422</color>
+    <color name="app_surface_container_highest">#FF312F2C</color>
+</resources>
