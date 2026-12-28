@@ -96,19 +96,27 @@ export function* wireframes(node) {
  *
  * A drawing or a picture is a line of its own length, so only its size and a hash of it are kept.
  */
-export function lines(root) {
+export const lines = (root) => placed(root).map(({ line }) => line);
+
+/**
+ * The same lines, each with the box its wireframe takes on the screen: left, top, width and height.
+ * A rotation or a scale is not in it.
+ */
+export function placed(root) {
   const out = [];
-  const go = (node, depth) => {
+  const go = (node, depth, left, top) => {
     const { id, type, identifier, x, y, width, height, style, children, ...others } = node;
     const words = [type];
     if (identifier !== undefined) words.push(`#${identifier}`);
     words.push(`at ${half(x ?? 0)},${half(y ?? 0)}`, `size ${half(width)}x${half(height)}`);
     for (const [key, value] of sorted(others)) words.push(`${key}=${short(key, value)}`);
     for (const [key, value] of sorted(style ?? {})) words.push(`style.${key}=${short(key, value)}`);
-    out.push("  ".repeat(depth) + words.join(" "));
-    for (const child of ordered(children ?? [])) go(child, depth + 1);
+    const box = [left + (x ?? 0), top + (y ?? 0), width, height];
+    out.push({ line: "  ".repeat(depth) + words.join(" "), box });
+    for (const child of ordered(children ?? []))
+      go(child, depth + 1, box[0] - (node.scrollX ?? 0), box[1] - (node.scrollY ?? 0));
   };
-  if (root) go(root, 0);
+  if (root) go(root, 0, 0, 0);
   return out;
 }
 

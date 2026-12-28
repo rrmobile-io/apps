@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Review the replays</title>
+    <link rel="stylesheet" href="/player.css" />
+    <link rel="stylesheet" href="/page.css" />
+    <script src="/player.js" defer></script>
+    <script src="/convert.js" defer></script>
+    <script type="module" src="/page.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>Replays beside the real screens</h1>
+      <p class="lead" id="about"></p>
+      <p class="problem" id="problem" role="alert" hidden></p>
+      <nav aria-label="Filters">
+        <fieldset data-filter="group">
+          <legend>Show</legend>
+        </fieldset>
+        <fieldset data-filter="app">
+          <legend>App</legend>
+        </fieldset>
+        <fieldset data-filter="device">
+          <legend>Device</legend>
+        </fieldset>
+        <label><input type="checkbox" id="outline" checked /> Outline changes</label>
+        <label><input type="checkbox" id="fine" /> Small differences too</label>
+        <button id="approve-all" class="main" hidden></button>
+      </nav>
+      <p class="lead" id="empty" hidden></p>
+      <div id="cards"></div>
+    </main>
+    <!-- Turns the difference of two layers into pink. No two renderers draw the edges of letters
+         alike, so "clear" shows what is left when thin lines are taken away, however faint, and what
+         is dark enough when the edges are evened out, such as a text that is not there. -->
+    <svg width="0" height="0" aria-hidden="true">
+      <filter id="clear" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB">
+        <feMorphology in="SourceGraphic" operator="erode" radius="2" />
+        <feColorMatrix
+          values="0 0 0 0 .84  0 0 0 0 .07  0 0 0 0 .45  12 12 12 0 -.3"
+          result="areas"
+        />
+        <feGaussianBlur in="SourceGraphic" stdDeviation="2" />
+        <feColorMatrix values="0 0 0 0 .84  0 0 0 0 .07  0 0 0 0 .45  3 3 3 0 -1.2" result="dark" />
+        <feMerge>
+          <feMergeNode in="areas" />
+          <feMergeNode in="dark" />
+        </feMerge>
+      </filter>
+      <filter id="every" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB">
+        <feColorMatrix values="0 0 0 0 .84  0 0 0 0 .07  0 0 0 0 .45  12 12 12 0 -.6" />
+      </filter>
+    </svg>
+    <dialog id="large" aria-label="One row, enlarged"></dialog>
+  </body>
+</html>

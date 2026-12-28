@@ -57,7 +57,7 @@ adb -s emulator-5554 emu kill
 
 An emulator of your own works too when its Android version, its screen's size and its density are those of `versions.json`, its language is English (United States), its text size is the usual one and it is not in dark mode. A recording depends on all of these, so the run stops when one differs. It turns the animations off and leaves them off.
 
-The result is `results/<app>/<device>/light/report.md`, with each row's recording beside it. `run` ends with 0 only when every row is the same.
+The result is `results/<app>/<device>/light/report.md`, with each row's recording and a picture of the real screen beside it. Nothing is compared with the picture. `run` ends with 0 only when every row is the same.
 
 | Result       | What it means                                                                      |
 | ------------ | ---------------------------------------------------------------------------------- |
@@ -74,16 +74,43 @@ The result is `results/<app>/<device>/light/report.md`, with each row's recordin
 | `broken`     | The recording's events do not fit together                                         |
 | `covered`    | Another window was in front, such as a box that says that another app has stopped  |
 
-`node scripts/compare.mjs <app> --device android-24` compares the last run again, without a device. To see a recording as a replay, send it to the collector service:
+`node scripts/compare.mjs <app> --device android-24` compares the last run again, without a device.
+
+## Review a run and approve it
+
+The comparison says what changed, and a person says whether it is right. The review page shows the rows for that, each with the real screen, the approved replay and the new one side by side, and what changed outlined:
 
 ```sh
-curl --data-binary @results/android-compose-1.13/android-24/light/TXT-01/1.ndjson \
-  -H "Content-Type: application/x-ndjson" http://localhost:4100/recordings/txt-01/events
+pnpm install
+node scripts/review.mjs
 ```
 
-## Approve a baseline
+The first line is needed once: it installs the converter and the player that the page plays the recordings with. The second downloads the results of the last run on GitHub of the branch you are on, and opens the page. It needs [GitHub's command line tool](https://cli.github.com), signed in. To see another run, give its number, which its address ends with. A run of a fork is refused.
 
-Read the report first. Then take the results from GitHub, with the number of the run that its address ends with, and approve them:
+- **Approve** makes the row's screen the baseline. It is written into your checkout, and you commit it as any other change. **Undo** takes it back while the page is open.
+- **Mark as fault** keeps a note with the row, and does not approve it.
+- **Log work** does the same, and also writes a Markdown file about it into a folder of yours.
+- A row that leaked, crashed or has another result that is no screen to approve has no such button.
+- A row of an app with `like` that has the same screen as the other app is under "Settled by another app". Approving that one settles both.
+
+The last column shows in pink where the pixels differ:
+
+- In a changed row, between the approved replay and the new one. The same player draws both, so a part that did not change stays blank.
+- In any other row, between the real screen and the replay. Android and a browser draw letters a little differently, so most text has some pink, and so has the status bar, which is not recorded. Look for whole areas, and for a text with much more of it than its neighbors. Thin lines, such as the edges of a shape, are left out until you turn on "Small differences too".
+
+It helps to find a place, and decides nothing: a row's result comes from its baseline alone.
+
+A click on the screens enlarges them, and the arrow keys go to the next row.
+
+The page is only for your machine. Notes go into `reviews/`, and to log work the page needs a folder. To name one, or another file for the notes, make `review.local.json`. Git ignores both:
+
+```json
+{ "notes": "/a/folder/of/yours/review-notes.json", "work": "/a/folder/of/yours" }
+```
+
+`node scripts/review.mjs --local` shows what `run` left in `results/`. Such a run cannot be approved: `baselines/` takes only runs made on GitHub, so that every baseline comes from the same kind of machine. To try it out, give `run`, `review` and `approve` a folder of your own with `--baselines <folder>`.
+
+Without the page, download the results and approve what the report lists, all of it or the rows of `--rows`:
 
 ```sh
 rm -rf results
@@ -91,9 +118,7 @@ gh run download <run> --name results --dir results
 node scripts/approve.mjs android-compose-1.13 --device android-24
 ```
 
-It takes the new and the changed rows, or those of `--rows`. It takes no row with another result, and only a run made on GitHub, so that every baseline comes from the same kind of machine. To try it out, give `run` and `approve` a folder of your own with `--baselines <folder>`.
-
-A baseline is a text file with one line for each wireframe, so a pull request shows what changed. An app with `like` in `versions.json` is compared with that other app's baselines, and has one of its own only where it differs.
+A baseline is a text file with one line for each wireframe, so a pull request shows what changed. Beside it is the recording it was read from, which is only there to be replayed. An app with `like` in `versions.json` is compared with that other app's baselines, and has one of its own only where it differs.
 
 ## What is where
 
@@ -107,7 +132,9 @@ A baseline is a text file with one line for each wireframe, so a pull request sh
 | `scripts/emulator.mjs`      | Makes an emulator in `emulators/`, which Git ignores, and starts it   |
 | `scripts/run.mjs`           | Tests an app on an emulator, and writes `results/`, which Git ignores |
 | `scripts/compare.mjs`       | Compares the last run again                                           |
-| `scripts/approve.mjs`       | Makes the last run the baseline                                       |
+| `scripts/review.mjs`        | Opens the review page, which is in `scripts/page/`                    |
+| `scripts/approve.mjs`       | Makes the last run the baseline, without the page                     |
+| `package.json`              | What the review page plays recordings with. Nothing else needs it     |
 | `baselines/`                | The approved screens. There are none yet                              |
 
 ## Change a version
@@ -115,6 +142,8 @@ A baseline is a text file with one line for each wireframe, so a pull request sh
 1. Change it in `versions.json`.
 2. Run `node scripts/create.mjs --lock <app>`, which builds the app and writes its lock file again. Without this, `create` refuses the app.
 3. Read what changed in the lock file: it is what the new version brings into an app.
+4. With a new version of the SDK, take the converter of the same version: change it in `package.json` and run `pnpm install`.
+5. When GitHub has tested it, review the run.
 
 ## Add a row
 

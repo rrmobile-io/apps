@@ -142,6 +142,17 @@ export function android(serial, devices) {
 
     alive,
 
+    /** What the screen shows, as a PNG. */
+    picture() {
+      const png = execFileSync(file, ["-s", serial, "exec-out", "screencap", "-p"], {
+        maxBuffer: 64 * 1024 * 1024,
+        stdio: ["ignore", "pipe", "pipe"],
+      });
+      if (!png.subarray(0, 4).equals(Buffer.from("\x89PNG", "latin1")))
+        throw new Error(`screencap gave no picture: ${png.subarray(0, 100)}`);
+      return png;
+    },
+
     /** What the app logged when the SDK reported an error to it. */
     sdkErrors: () =>
       adb("logcat", "-d", "-v", "raw", "-s", `${TAG}:E`)

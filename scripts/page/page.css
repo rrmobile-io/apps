@@ -1,0 +1,326 @@
+:root {
+  color-scheme: light dark;
+  --page: light-dark(#f3f4f6, #15171b);
+  --card: light-dark(#fff, #1f2228);
+  --ink: light-dark(#17191d, #eceef1);
+  --quiet: light-dark(#5b626d, #a2a9b4);
+  --line: light-dark(#d9dce1, #363a42);
+  --bad: light-dark(#b3261e, #ff9b91);
+  --warn: light-dark(#7a5200, #f0c060);
+  --good: light-dark(#1b6b3a, #7fd49c);
+  --main: light-dark(#1b5e3b, #8fe0ad);
+  --on-main: light-dark(#fff, #10231a);
+}
+* {
+  box-sizing: border-box;
+}
+[hidden] {
+  display: none !important;
+}
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font:
+    16px/1.5 system-ui,
+    sans-serif;
+}
+main {
+  max-width: 1440px;
+  margin: auto;
+  padding: 28px 20px;
+}
+h1 {
+  font-size: 26px;
+  line-height: 1.2;
+  margin: 0 0 8px;
+}
+h2 {
+  font-size: 18px;
+  line-height: 1.3;
+  margin: 0;
+}
+a {
+  color: inherit;
+}
+.lead {
+  max-width: 76ch;
+  margin: 0 0 14px;
+  color: var(--quiet);
+}
+.lead strong {
+  color: var(--ink);
+}
+.about,
+.why,
+figcaption {
+  margin: 0;
+  color: var(--quiet);
+  font-size: 14px;
+}
+.why {
+  color: var(--ink);
+}
+.problem {
+  position: sticky;
+  top: 8px;
+  z-index: 3;
+  padding: 10px 14px;
+  border: 1px solid var(--bad);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--bad);
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+  padding: 12px 0;
+  background: var(--page);
+}
+fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+legend {
+  float: left;
+  padding: 5px 6px 0 0;
+  color: var(--quiet);
+}
+button,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 4px 12px;
+}
+button {
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--page);
+  border-color: var(--ink);
+}
+button.main {
+  background: var(--main);
+  color: var(--on-main);
+  border-color: var(--main);
+}
+button.link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--quiet);
+  text-decoration: underline;
+}
+
+#cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 600px), 1fr));
+  gap: 18px;
+  align-items: start;
+}
+article {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+}
+/* Four screens need more room than three. */
+@media (min-width: 1260px) {
+  article[data-status="changed"] {
+    grid-column: span 2;
+  }
+}
+article header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.badge {
+  flex: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+.badge[data-kind="good"] {
+  color: var(--good);
+}
+.badge[data-kind="new"] {
+  color: var(--warn);
+}
+.badge[data-kind="bad"] {
+  color: var(--bad);
+}
+.screens {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  gap: 10px;
+  cursor: zoom-in;
+}
+figure {
+  margin: 0;
+  min-width: 0;
+}
+figcaption {
+  margin-top: 4px;
+}
+img,
+.screen {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.screen {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 9 / 20;
+}
+.screen.none {
+  margin: 0;
+  padding: 16px;
+  color: var(--quiet);
+}
+.stage {
+  position: absolute;
+  transform-origin: 0 0;
+  background: #fff;
+}
+.stage iframe {
+  border: 0;
+  pointer-events: none;
+}
+.behind,
+.difference,
+.layer {
+  position: absolute;
+  inset: 0;
+}
+.stage img {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 0;
+}
+.behind {
+  opacity: 0.25;
+  filter: grayscale(1);
+}
+.difference {
+  isolation: isolate;
+  background: #000;
+  /* Without the outermost line, which the two layers do not fill alike. */
+  clip-path: inset(1.5px);
+  filter: url("#clear");
+}
+.difference.exact,
+.fine .difference {
+  filter: url("#every");
+}
+/* The first is blended too, with black, which leaves it as it is: a browser draws slanted edges
+   another way in a layer that is blended than in one that is not. */
+.layer {
+  background: #fff;
+  mix-blend-mode: difference;
+}
+.replayer-mouse,
+.replayer-mouse-tail {
+  display: none;
+}
+.box {
+  position: absolute;
+  outline: 3px solid #d62f7f;
+  outline-offset: 1px;
+}
+.box.before {
+  outline-style: dashed;
+}
+.plain .box {
+  display: none;
+}
+
+pre {
+  max-height: 320px;
+  overflow: auto;
+  margin: 8px 0 0;
+  font-size: 13px;
+}
+.notes {
+  margin: 0;
+  padding-left: 20px;
+}
+.notes .fault::marker,
+.notes .fault strong {
+  color: var(--bad);
+}
+.notes .limit::marker,
+.notes .limit strong {
+  color: var(--warn);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+form {
+  display: grid;
+  flex: 1;
+  gap: 8px;
+}
+textarea {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+}
+
+dialog {
+  width: max-content;
+  max-width: 98vw;
+  max-height: 98vh;
+  padding: 14px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--ink);
+}
+dialog::backdrop {
+  background: #000b;
+}
+dialog header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 16px;
+  margin-bottom: 10px;
+}
+dialog header .actions {
+  margin-left: auto;
+}
+dialog .screens {
+  grid-auto-columns: min(calc((98vh - 130px) * 0.47), 31vw);
+  cursor: default;
+}
+dialog .screens:has(> :nth-child(4)) {
+  grid-auto-columns: min(calc((98vh - 130px) * 0.47), 23vw);
+}

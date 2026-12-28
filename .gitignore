@@ -22,3 +22,7 @@ node_modules/
 *.keystore
 *.p12
 .env
+
+# What review.mjs downloaded, and where its notes go.
+/reviews/
+/review.local.json

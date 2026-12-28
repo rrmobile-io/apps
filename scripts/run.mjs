@@ -123,6 +123,7 @@ async function take(row, time) {
     join(folder, row.id, `${time}.ndjson`),
     events.map((event) => `${JSON.stringify(event)}\n`).join(""),
   );
+  if (time === 1) photograph(row);
   const about = events.find((event) => event.data?.tag === "recording-meta")?.data.payload;
   if (about?.app !== app || about?.recordVersion !== list.sdk.android)
     throw new Error(
@@ -134,6 +135,18 @@ async function take(row, time) {
   if (other) return { status: "covered", why: `another window is in front: ${other}` };
   if (!settled)
     return { status: "unfinished", why: `not whole and quiet after ${LATEST / 1000} seconds` };
+}
+
+/**
+ * Keeps what the emulator shows, for the person who reviews the replay. Nothing is compared with it,
+ * so a row does not fail without it.
+ */
+function photograph(row) {
+  try {
+    writeFileSync(join(folder, row.id, "screen.png"), device.picture());
+  } catch (error) {
+    console.error(`\nNo picture of ${row.id}: ${error.message}`);
+  }
 }
 
 /** Whether the row itself is on the screen: a page is often recorded empty first. */

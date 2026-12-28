@@ -1,0 +1,9 @@
+# pnpm installs no version published less than a day (1440 minutes) ago: most malicious releases are
+# found and pulled within hours. Our own converter is taken at once, because this repo tests what was
+# just released.
+minimumReleaseAge: 1440
+minimumReleaseAgeExclude:
+  - "@rrmobile/convert"
+
+# No package runs a script of its own when it is installed.
+allowBuilds: {}

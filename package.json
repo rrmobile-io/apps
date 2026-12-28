@@ -1,0 +1,13 @@
+{
+  "name": "rrmobile-apps",
+  "private": true,
+  "description": "What the review page plays recordings with. The other scripts need no package.",
+  "license": "MIT",
+  "dependencies": {
+    "@fontsource-variable/dancing-script": "5.3.1",
+    "@fontsource-variable/noto-serif": "5.3.1",
+    "@fontsource-variable/roboto": "5.3.1",
+    "@rrmobile/convert": "0.3.0",
+    "@rrweb/replay": "2.4.2"
+  }
+}
