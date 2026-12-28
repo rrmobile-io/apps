@@ -8,15 +8,17 @@ const APP_PORT = "tcp:4100";
 const TAG = "rrmobile-apps";
 const sleep = (ms) => new Promise((done) => setTimeout(done, ms));
 
-function adbPath() {
-  const homes = [
+/** Where the Android SDK may be, the most certain place first. */
+export const homes = () =>
+  [
     process.env.ANDROID_HOME,
     process.env.ANDROID_SDK_ROOT,
     join(homedir(), "Library/Android/sdk"),
     "/Library/Android/sdk",
-  ];
-  const found = homes
-    .filter(Boolean)
+  ].filter(Boolean);
+
+export function adbPath() {
+  const found = homes()
     .map((home) => join(home, "platform-tools/adb"))
     .find(existsSync);
   return found ?? "adb";
@@ -59,7 +61,6 @@ export function android(serial, devices) {
     throw new Error(
       `${serial} has API ${version}. versions.json has: ${Object.keys(devices).join(", ")}`,
     );
-  check();
 
   /** A recording depends on these settings, so a device that has others is refused. */
   function check() {
@@ -96,6 +97,7 @@ export function android(serial, devices) {
   return {
     name,
     serial,
+    check,
 
     install(apk, app) {
       adb("install", "-r", "-d", apk);

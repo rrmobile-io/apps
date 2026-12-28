@@ -49,15 +49,17 @@ const unknown = asked.rows?.filter((id) => !all.some((row) => row.id === id)) ??
 if (unknown.length) fail(`${app} has no row ${unknown.join(", ")}`);
 const rows = asked.rows ? all.filter((row) => asked.rows.includes(row.id)) : all;
 
-const device = (() => {
-  try {
-    return android(asked.device, list.devices);
-  } catch (error) {
-    return fail(error.message);
-  }
-})();
-const folder = resultsOf(app, device.name);
-rmSync(folder, { recursive: true, force: true });
+let device;
+let folder;
+try {
+  device = android(asked.device, list.devices);
+  folder = resultsOf(app, device.name);
+  // Before the check, so that a run that is refused leaves no older report behind.
+  rmSync(folder, { recursive: true, force: true });
+  device.check();
+} catch (error) {
+  fail(error.message);
+}
 mkdirSync(folder, { recursive: true });
 
 const inbox = await receiver();

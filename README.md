@@ -42,21 +42,20 @@ It sends its recording to `http://localhost:4100` on the device. A test leads th
 
 A test opens every row on an emulator, records it, and compares the screen in the recording with an approved one, its baseline.
 
+GitHub does it for every pull request and every change of `main`, for all apps on all Android versions ([`android.yml`](.github/workflows/android.yml)). The run's page shows the reports. To do it on your machine:
+
 ```sh
 node scripts/create.mjs --build android-compose-1.13
+node scripts/emulator.mjs android-24
 node scripts/run.mjs android-compose-1.13 --device emulator-5554
+adb -s emulator-5554 emu kill
 ```
 
-`--rows BTN-01,TXT-01` runs only those. Two emulators can be tested at the same time, each with a command of its own.
+`--rows BTN-01,TXT-01` runs only those. Two emulators can be tested at the same time: give the second one `--port 5556`, and `run` its name, `emulator-5556`.
 
-The emulator must be as `versions.json` says, because a recording depends on it, and the run stops when it is not:
+`emulator` makes a new emulator each time, as `versions.json` describes it, and runs it without a window. It needs the system image, and names the command that installs it. With `--install` it does that itself, which downloads a few gigabytes.
 
-| Device         | Android Studio's hardware profile | System image |
-| -------------- | --------------------------------- | ------------ |
-| `android-24`   | Pixel 4                           | API 24       |
-| `android-37.1` | Medium Phone                      | API 37.1     |
-
-Its language is English (United States), its text size the usual one, and it is not in dark mode. The run turns its animations off and leaves them off, so use an emulator that is there for the tests.
+An emulator of your own works too when its Android version, its screen's size and its density are those of `versions.json`, its language is English (United States), its text size is the usual one and it is not in dark mode. A recording depends on all of these, so the run stops when one differs. It turns the animations off and leaves them off.
 
 The result is `results/<app>/<device>/light/report.md`, with each row's recording beside it. `run` ends with 0 only when every row is the same.
 
@@ -84,9 +83,11 @@ curl --data-binary @results/android-compose-1.13/android-24/light/TXT-01/1.ndjso
 
 ## Approve a baseline
 
-Read the report first. Then:
+Read the report first. Then take the results from GitHub, with the number of the run that its address ends with, and approve them:
 
 ```sh
+rm -rf results
+gh run download <run> --name results --dir results
 node scripts/approve.mjs android-compose-1.13 --device android-24
 ```
 
@@ -103,6 +104,7 @@ A baseline is a text file with one line for each wireframe, so a pull request sh
 | `templates/android-common/` | What every Android app has: Gradle, the SDK's setup and the pictures  |
 | `templates/*/locks/`        | The exact version of every library each app is built with             |
 | `scripts/create.mjs`        | Makes the apps in `generated/`, which Git ignores                     |
+| `scripts/emulator.mjs`      | Makes an emulator in `emulators/`, which Git ignores, and starts it   |
 | `scripts/run.mjs`           | Tests an app on an emulator, and writes `results/`, which Git ignores |
 | `scripts/compare.mjs`       | Compares the last run again                                           |
 | `scripts/approve.mjs`       | Makes the last run the baseline                                       |

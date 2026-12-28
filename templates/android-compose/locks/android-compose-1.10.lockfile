@@ -1,4 +1,4 @@
-# {"sdk":"0.2.1","template":"android-compose","compose":"1.10","composeBom":"2025.12.00","activity":"1.12.2","kotlin":"2.2.21","agp":"8.13.2","gradle":"8.13","gradleSha256":"20f1b1176237254a6fc204d8434196fa11a4cfb387567519c61556e8710aed78","java":17,"targetSdk":36}
+# {"sdk":"0.3.0","template":"android-compose","compose":"1.10","composeBom":"2025.12.00","activity":"1.12.2","kotlin":"2.2.21","agp":"8.13.2","gradle":"8.13","gradleSha256":"20f1b1176237254a6fc204d8434196fa11a4cfb387567519c61556e8710aed78","java":17,"targetSdk":36}
 # This is a Gradle generated file for dependency locking.
 # Manual edits can break the build and are not advised.
 # This file is expected to be part of source control.
@@ -102,9 +102,9 @@ com.squareup.okhttp3:okhttp-android:5.5.1=releaseRuntimeClasspath
 com.squareup.okhttp3:okhttp:5.5.1=releaseRuntimeClasspath
 com.squareup.okio:okio-jvm:3.18.1=releaseRuntimeClasspath
 com.squareup.okio:okio:3.18.1=releaseRuntimeClasspath
-io.rrmobile.android:record-compose:0.2.1=releaseCompileClasspath,releaseRuntimeClasspath
-io.rrmobile.android:record:0.2.1=releaseCompileClasspath,releaseRuntimeClasspath
-io.rrmobile.android:upload:0.2.1=releaseCompileClasspath,releaseRuntimeClasspath
+io.rrmobile.android:record-compose:0.3.0=releaseCompileClasspath,releaseRuntimeClasspath
+io.rrmobile.android:record:0.3.0=releaseCompileClasspath,releaseRuntimeClasspath
+io.rrmobile.android:upload:0.3.0=releaseCompileClasspath,releaseRuntimeClasspath
 org.jetbrains.kotlin:kotlin-stdlib:2.2.21=releaseCompileClasspath,releaseRuntimeClasspath
 org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0=releaseCompileClasspath,releaseRuntimeClasspath
 org.jetbrains.kotlinx:kotlinx-coroutines-bom:1.9.0=releaseCompileClasspath,releaseRuntimeClasspath

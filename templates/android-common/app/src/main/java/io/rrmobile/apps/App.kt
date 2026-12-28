@@ -15,11 +15,12 @@ class App : Application() {
             UploadOptions(
                 serverUrl = BuildConfig.COLLECTOR_URL + "/recordings/{recordingId}/events/ws",
                 publicApiKey = "public_key_apps",
-                meta = mapOf("app" to BuildConfig.APP),
-                record = RecordOptions(
-                    errorHandler = { error -> Log.e("rrmobile-apps", "The SDK reported an error", error) },
-                ),
-            ),
+            ) {
+                meta = mapOf("app" to BuildConfig.APP)
+                record = RecordOptions {
+                    errorHandler = { error -> Log.e("rrmobile-apps", "The SDK reported an error", error) }
+                }
+            },
         )
     }
 }

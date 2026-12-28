@@ -4,6 +4,9 @@
 # What a run recorded and found.
 /results/
 
+# The emulators that scripts/emulator.mjs starts.
+/emulators/
+
 # What a build or an editor leaves behind.
 .gradle/
 .kotlin/
