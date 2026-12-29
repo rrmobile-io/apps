@@ -15,6 +15,8 @@ import { fail, list, root } from "./lib/results.mjs";
 
 /** How long an emulator may take to start, in ms. A machine of GitHub is slower than a laptop. */
 const LATEST = 8 * 60_000;
+/** How long the screen must stay as it is before an app is opened on it, in ms. */
+const STEADY = 10_000;
 const sleep = (ms) => new Promise((done) => setTimeout(done, ms));
 
 const { values, positionals } = parseArgs({
@@ -135,6 +137,19 @@ while (!ready()) {
 shell("cmd uimode night no");
 // A box that says that another app has stopped would cover the app under test.
 shell("settings put global hide_error_dialogs 1");
+// Leaving the dark mode makes Android 17 build its navigation bar again. It is away for some seconds,
+// and an app opened then gets a screen without it, so its page is higher than in every later row.
+const bars = () =>
+  shell("dumpsys window | grep -E 'mCurrentFocus=|InsetsSource id=.*type=navigationBars'");
+let seen;
+let since;
+while (!seen || Date.now() - since < STEADY) {
+  if (Date.now() - started > LATEST)
+    fail(`The screen of ${serial} did not come to rest after ${LATEST / 60_000} minutes:\n${seen}`);
+  const now = bars();
+  if (now !== seen || now.includes("visible=false")) [seen, since] = [now, Date.now()];
+  await sleep(500);
+}
 console.log(
   `${serial}  ${name}, ${image}, ready in ${Math.round((Date.now() - started) / 1000)} s`,
 );

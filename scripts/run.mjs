@@ -107,8 +107,8 @@ async function take(row, time) {
     await sleep(100);
     recording = [...inbox.recordings.values()].findLast((one) => !before.has(one.id));
     // A recording can look whole although the app crashed right after it was sent.
-    if (!running || !device.alive(running))
-      return { status: "crashed", why: "the app's process is gone" };
+    if (!running) return crashed(row, "the app did not start");
+    if (!device.alive(running)) return crashed(row, "the app's process is gone");
     settled =
       recording !== undefined &&
       Date.now() - recording.last >= QUIET &&
@@ -132,9 +132,18 @@ async function take(row, time) {
   const errors = device.sdkErrors();
   if (errors.length) return { status: "error", why: `the SDK reported: ${errors[0]}` };
   const other = device.covered(build.applicationId);
+  // Asked last: an app that is gone has no window in front either.
+  if (!device.alive(running)) return crashed(row, "the app's process is gone");
   if (other) return { status: "covered", why: `another window is in front: ${other}` };
   if (!settled)
     return { status: "unfinished", why: `not whole and quiet after ${LATEST / 1000} seconds` };
+}
+
+/** Keeps Android's log beside the recording: it is the only place that says why an app is gone. */
+function crashed(row, why) {
+  mkdirSync(join(folder, row.id), { recursive: true });
+  writeFileSync(join(folder, row.id, "crash.txt"), device.log());
+  return { status: "crashed", why: `${why}. Its log is in ${row.id}/crash.txt` };
 }
 
 /**

@@ -67,7 +67,7 @@ The result is `results/<app>/<device>/light/report.md`, with each row's recordin
 | `missing`    | There is a baseline, and the app has no such row                                   |
 | `unstable`   | Two recordings of the row differ, so there is nothing to compare                   |
 | `leaked`     | The recording holds a text that a masked field shows. No baseline can approve that |
-| `crashed`    | The app ended, even if its recording looks whole                                   |
+| `crashed`    | The app ended, even if its recording looks whole. `crash.txt` beside it is the log |
 | `silent`     | No recording came                                                                  |
 | `unfinished` | The row did not come, or the recording was never quiet, in 20 seconds              |
 | `error`      | The SDK reported an error to the app                                               |
@@ -135,7 +135,7 @@ A baseline is a text file with one line for each wireframe, so a pull request sh
 | `scripts/review.mjs`        | Opens the review page, which is in `scripts/page/`                    |
 | `scripts/approve.mjs`       | Makes the last run the baseline, without the page                     |
 | `package.json`              | What the review page plays recordings with. Nothing else needs it     |
-| `baselines/`                | The approved screens. There are none yet                              |
+| `baselines/`                | The approved screens, and the recordings they were read from          |
 
 ## Change a version
 

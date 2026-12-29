@@ -1,0 +1,42 @@
+root at 0,0 size 392.5x829
+  view at 0,0 size 392.5x829 style.backgroundColor="#fafafa" style.clip=true
+    view at 0,0 size 392.5x829 style.backgroundColor="#faf7f2" style.clip=true
+      view at 0,0 size 392.5x829
+        view at 0,0 size 392.5x88
+          image at 0,0 size 392.5x88 vector=[110 characters, 62535a54cb92]
+          view at 0,24 size 392.5x64 style.clip=true
+            view at 8,12 size 40x40 style.borderRadius=20 style.clip=true
+              image at 8,8 size 24x24 vector=[156 characters, a808d2687d71]
+            text at 56,18 size 71.5x28 lineBreaks=[] text="TXT-01" style.color="#121212" style.fontSize=22 style.fontWeight=700 style.lineHeight=28
+        view at 0,88 size 392.5x693 scrollY=0 style.clip=true
+          view #TXT-01 at 24,0 size 344.5x840
+            view at 0,16 size 320.5x24
+              text at 70,0 size 250.5x24 lineBreaks=[] text="Text: type scale, color, alignment" style.color="#121212" style.fontSize=16 style.fontWeight=600 style.letterSpacing=0.2 style.lineHeight=24
+              view at 0,1 size 58x22 style.backgroundColor="#121212" style.borderRadius=6 style.clip=true
+                text at 8,3 size 42x16 lineBreaks=[] text="TXT-01" style.color="#ffffff" style.fontFamily="monospace" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            text at 0,52 size 312.5x67 lineBreaks=[] text="displayLarge" style.color="#121212" style.fontSize=57 style.fontWeight=900 style.letterSpacing=-1.5 style.lineHeight=66.9
+            text at 0,119 size 295.5x52.5 lineBreaks=[] text="displayMedium" style.color="#121212" style.fontSize=45 style.fontWeight=900 style.letterSpacing=-1 style.lineHeight=52.7
+            text at 0,171.5 size 204.5x44 lineBreaks=[] text="displaySmall" style.color="#121212" style.fontSize=36 style.fontWeight=800 style.letterSpacing=-0.5 style.lineHeight=44
+            text at 0,215.5 size 202x40 lineBreaks=[] text="headlineLarge" style.color="#121212" style.fontSize=32 style.fontWeight=800 style.letterSpacing=-0.5 style.lineHeight=40
+            text at 0,255.5 size 209.5x36 lineBreaks=[] text="headlineMedium" style.color="#121212" style.fontSize=28 style.fontWeight=700 style.lineHeight=36
+            text at 0,291.5 size 154x32 lineBreaks=[] text="headlineSmall" style.color="#121212" style.fontSize=24 style.fontWeight=700 style.lineHeight=32
+            text at 0,323.5 size 93x28 lineBreaks=[] text="titleLarge" style.color="#121212" style.fontSize=22 style.fontWeight=700 style.lineHeight=28
+            text at 0,351.5 size 92x24 lineBreaks=[] text="titleMedium" style.color="#121212" style.fontSize=16 style.fontWeight=600 style.letterSpacing=0.2 style.lineHeight=24
+            text at 0,375.5 size 59.5x20 lineBreaks=[] text="titleSmall" style.color="#121212" style.fontWeight=600 style.letterSpacing=0.1 style.lineHeight=20
+            text at 0,395.5 size 79x24 lineBreaks=[] text="bodyLarge" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+            text at 0,419.5 size 83.5x20 lineBreaks=[] text="bodyMedium" style.color="#121212" style.letterSpacing=0.2 style.lineHeight=20
+            text at 0,439.5 size 60.5x16 lineBreaks=[] text="bodySmall" style.color="#121212" style.fontSize=12 style.letterSpacing=0.4 style.lineHeight=16
+            text at 0,455.5 size 69.5x20 lineBreaks=[] text="labelLarge" style.color="#121212" style.fontWeight=600 style.letterSpacing=0.5 style.lineHeight=20
+            text at 0,475.5 size 74x16 lineBreaks=[] text="labelMedium" style.color="#121212" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            text at 0,491.5 size 55.5x16 lineBreaks=[] text="labelSmall" style.color="#121212" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            text at 0,515.5 size 35x16 lineBreaks=[] text="Colors" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            text at 0,534 size 58.5x24 lineBreaks=[] text="Primary" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+            text at 0,558 size 52x24 lineBreaks=[] text="Accent" style.color="#ff4b1f" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+            text at 0,582 size 47.5x24 lineBreaks=[] text="Muted" style.color="#55504a" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+            text at 0,606 size 36.5x24 lineBreaks=[] text="Error" style.color="#b3261e" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+            text at 0,638 size 54x16 lineBreaks=[] text="Alignment" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            text at 0,656 size 344.5x24 lineBreaks=[] text="Start" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+            text at 0,680 size 344.5x24 lineBreaks=[] text="Center" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24 style.textAlign="center"
+            text at 0,704 size 344.5x24 lineBreaks=[] text="End" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24 style.textAlign="right"
+            text at 0,728 size 344.5x96 lineBreaks=[48,93,136] text="The court sneaker returns in full-grain leather with a stitched cupsole, a padded collar and waxed cotton laces. Made in small batches, numbered by hand." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24 style.textAlign="justify"
+    view at 0,781 size 392.5x48 style.backgroundColor="#1b1b1b80"

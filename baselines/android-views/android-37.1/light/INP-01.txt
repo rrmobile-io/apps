@@ -1,0 +1,98 @@
+root at 0,0 size 411.5x914.5
+  view at 0,0 size 411.5x914.5 style.backgroundColor="#faf7f2" style.clip=true
+    view #action_bar_root at 0,0 size 411.5x914.5
+      view at 0,0 size 411.5x914.5 style.backgroundColor="#faf7f2"
+        view #toolbar at 0,24 size 411.5x64
+          text at 60,17 size 70x29.5 lineBreaks=[] text="INP-01" style.color="#1d1b20" style.fontSize=22.1 style.fontWeight=700 style.lineHeight=29.7
+          image at 16,20 size 24x24 fit="fill" src=[844 characters, 5f33a8465266]
+        view #content at 0,88 size 411.5x802.5
+          view #page at 0,0 size 411.5x802.5 scrollY=0
+            view #column at 0,0 size 411.5x1078.5
+              view #inp_01 at 24,0 size 363.5x1046.5
+                view at 0,16 size 363.5x45.5
+                  text #element_title at 69.5,0 size 293.5x45.5 lineBreaks=[26] text="TextInputLayout (filled), TextInputEditText" style.color="#1d1b20" style.fontSize=16 style.fontWeight=600 style.letterSpacing=0.15 style.lineHeight=24
+                  view #element_code at 0,12 size 57.5x21 style.backgroundColor="#121212" style.borderRadius=6.1
+                    text at 8,3 size 41.5x15 lineBreaks=[] text="INP-01" style.color="#ffffff" style.fontFamily="monospace" style.fontSize=11 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #element_note at 0,66 size 363.5x48.5 lineBreaks=[59,127] text="Widget.Material3.TextInputLayout.FilledBox. The label, the helper text, the error, the counter, the prefix, the suffix and the icons are views of the layout. None of them is the value." style.color="#55504a" style.fontSize=12.2 style.letterSpacing=0.41 style.lineHeight=16
+                text at 0,134.5 size 118.5x15 lineBreaks=[] text="Label and placeholder" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=14.9
+                view #inp_01_label_layout at 0,151 size 363.5x55.5
+                  view #inp_01_label at 0,0 size 363.5x55.5
+                    image at 0,0 size 363.5x55.5 vector=[252 characters, 5d4a139e2706]
+                    input at 16,24 size 331.5x21.5 inputType="text" masked=true value="" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5
+                  text at 16,18 size 73x19 lineBreaks=[] text="Full name" style.color="#55504a" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=18.8
+                  view at 0,54.5 size 363.5x1 style.backgroundColor="#8a847c"
+                text at 0,215 size 124x15 lineBreaks=[] text="Start icon and end icon" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=14.9
+                view #inp_01_icons_layout at 0,231.5 size 363.5x55.5
+                  view at 0,0 size 363.5x55.5
+                    view #inp_01_icons at 0,0 size 363.5x55.5
+                      image at 0,0 size 363.5x55.5 vector=[252 characters, 5d4a139e2706]
+                      input at 52,24 size 259x21.5 inputType="text" masked=true value="*****" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5
+                    image #text_input_start_icon at 12,16 size 24x24 fit="fill" src=[1760 characters, 405ade9505e2]
+                    image #inp_01_icons_end at 327.5,16 size 24x24 fit="fill" src=[1664 characters, 8967982a4c53]
+                  text at 52,10 size 81x14 lineBreaks=[] text="Find a product" style.color="#55504a" style.fontSize=12 style.letterSpacing=0.4 style.lineHeight=14.1
+                  view at 0,54.5 size 363.5x1 style.backgroundColor="#8a847c"
+                text #inp_01_icons_result at 0,295 size 146.5x16.5 lineBreaks=[] text="End icon pressed 0 times" style.color="#55504a" style.fontSize=12.2 style.letterSpacing=0.41 style.lineHeight=16.4
+                text at 0,319.5 size 363.5x31 lineBreaks=[68] text="Clear button (endIconMode clear_text): it shows while the field has the focus" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+                view #inp_01_clear_layout at 0,352.5 size 363.5x55.5
+                  view #inp_01_clear at 0,0 size 363.5x55.5
+                    image at 0,0 size 363.5x55.5 vector=[252 characters, 5d4a139e2706]
+                    input at 16,24 size 331.5x21.5 inputType="text" masked=true value="********" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5
+                  text at 16,10 size 68x14 lineBreaks=[] text="Promo code" style.color="#55504a" style.fontSize=12 style.letterSpacing=0.4 style.lineHeight=14.1
+                  view at 0,54.5 size 363.5x1 style.backgroundColor="#8a847c"
+                text at 0,416 size 89x15 lineBreaks=[] text="Prefix and suffix" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=14.9
+                view #inp_01_prefix_layout at 0,433 size 363.5x55.5
+                  view at 0,0 size 363.5x55.5
+                    view #inp_01_prefix at 0,0 size 363.5x55.5
+                      image at 0,0 size 363.5x55.5 vector=[252 characters, 5d4a139e2706]
+                      input at 27,24 size 295x21.5 inputType="number" masked=true value="**" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5
+                    text #textinput_prefix_text at 16,24 size 9x21.5 lineBreaks=[] text="$" style.color="#55504a" style.fontSize=16 style.fontWeight=600 style.letterSpacing=0.15 style.lineHeight=21.7
+                    text #textinput_suffix_text at 324,24 size 23x21.5 lineBreaks=[] text=".00" style.color="#55504a" style.fontSize=16 style.fontWeight=600 style.letterSpacing=0.15 style.lineHeight=21.7
+                  text at 16,10 size 95x14 lineBreaks=[] text="Gift card amount" style.color="#55504a" style.fontSize=12 style.letterSpacing=0.4 style.lineHeight=14.1
+                  view at 0,54.5 size 363.5x1 style.backgroundColor="#8a847c"
+                text at 0,496.5 size 60x15 lineBreaks=[] text="Helper text" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=14.9
+                view #inp_01_supporting_layout at 0,513 size 363.5x76
+                  view #inp_01_supporting at 0,0 size 363.5x55.5
+                    image at 0,0 size 363.5x55.5 vector=[252 characters, 5d4a139e2706]
+                    input at 16,24 size 331.5x21.5 inputType="email" masked=true value="" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5
+                  text at 16,18 size 42x19 lineBreaks=[] text="Email" style.color="#55504a" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=18.8
+                  view at 0,54.5 size 363.5x1 style.backgroundColor="#8a847c"
+                  text #textinput_helper_text at 16,60 size 331.5x16.5 lineBreaks=[] text="Used for your receipt only." style.color="#55504a" style.fontSize=12.2 style.letterSpacing=0.41 style.lineHeight=16.4
+                text at 0,597.5 size 94.5x15 lineBreaks=[] text="Error with its icon" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=14.9
+                view #inp_01_error_layout at 0,614 size 363.5x76
+                  view at 0,0 size 363.5x55.5
+                    view #inp_01_error at 0,0 size 363.5x55.5
+                      image at 0,0 size 363.5x55.5 vector=[252 characters, 5d4a139e2706]
+                      input at 16,24 size 295x21.5 inputType="text" masked=true value="****" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5
+                    image #text_input_error_icon at 327.5,16 size 24x24 fit="fill" src=[1500 characters, 8959b5ed0bca]
+                  text at 16,10 size 61.5x14 lineBreaks=[] text="Order code" style.color="#b3261e" style.fontSize=12 style.letterSpacing=0.4 style.lineHeight=14.1
+                  view at 0,54.5 size 363.5x1 style.backgroundColor="#b3261e"
+                  text #textinput_error at 16,60 size 331.5x16.5 lineBreaks=[] text="Enter all 6 characters" style.color="#b3261e" style.fontSize=12.2 style.letterSpacing=0.41 style.lineHeight=16.4
+                text at 0,698.5 size 42.5x15 lineBreaks=[] text="Counter" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=14.9
+                view #inp_01_counter_layout at 0,715 size 363.5x76
+                  view #inp_01_counter at 0,0 size 363.5x55.5
+                    image at 0,0 size 363.5x55.5 vector=[252 characters, 5d4a139e2706]
+                    input at 16,24 size 331.5x21.5 inputType="text" masked=true value="******" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5
+                  text at 16,10 size 115x14 lineBreaks=[] text="Name on the gift tag" style.color="#55504a" style.fontSize=12 style.letterSpacing=0.4 style.lineHeight=14.1
+                  view at 0,54.5 size 363.5x1 style.backgroundColor="#8a847c"
+                  text #textinput_counter at 320.5,60 size 27x16.5 lineBreaks=[] text="6/20" style.color="#55504a" style.fontSize=12.2 style.letterSpacing=0.41 style.lineHeight=16.4
+                text at 0,799 size 46.5x15 lineBreaks=[] text="Disabled" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=14.9
+                view #inp_01_disabled_layout at 0,816 size 363.5x55.5 disabled=true
+                  view #inp_01_disabled at 0,0 size 363.5x55.5 disabled=true
+                    image at 0,0 size 363.5x55.5 vector=[252 characters, 97420c0a4769]
+                    input at 16,24 size 331.5x21.5 inputType="text" masked=true value="*****************" style.color="#12121261" style.fontSize=16 style.letterSpacing=0.5
+                  text at 16,10 size 44.5x14 lineBreaks=[] text="Delivery" style.color="#12121261" style.fontSize=12 style.letterSpacing=0.4 style.lineHeight=14.1
+                  view at 0,54.5 size 363.5x1 style.backgroundColor="#12121261"
+                text at 0,879.5 size 53.5x15 lineBreaks=[] text="Read-only" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=14.9
+                view #inp_01_readonly_layout at 0,896.5 size 363.5x55.5
+                  view #inp_01_readonly at 0,0 size 363.5x55.5
+                    image at 0,0 size 363.5x55.5 vector=[252 characters, 5d4a139e2706]
+                    input at 16,24 size 331.5x21.5 inputType="textarea" masked=true value="********" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5
+                  text at 16,10 size 76.5x14 lineBreaks=[] text="Order number" style.color="#55504a" style.fontSize=12 style.letterSpacing=0.4 style.lineHeight=14.1
+                  view at 0,54.5 size 363.5x1 style.backgroundColor="#8a847c"
+                text at 0,960 size 33.5x15 lineBreaks=[] text="Dense" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=14.9
+                view #inp_01_dense_layout at 0,977 size 363.5x53.5
+                  view #inp_01_dense at 0,0 size 363.5x53.5
+                    image at 0,0 size 363.5x53.5 vector=[252 characters, 24039e8684cb]
+                    input at 16,24 size 331.5x21.5 inputType="text" masked=true value="" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5
+                  text at 16,17 size 149.5x19 lineBreaks=[] text="Company (optional)" style.color="#55504a" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=18.8
+                  view at 0,52.5 size 363.5x1 style.backgroundColor="#8a847c"

@@ -1,0 +1,65 @@
+root at 0,0 size 392.5x829
+  view at 0,0 size 392.5x829 style.backgroundColor="#faf7f2" style.clip=true
+    view #action_bar_root at 0,0 size 392.5x829
+      view at 0,0 size 392.5x829 style.backgroundColor="#faf7f2"
+        view #toolbar at 0,24 size 392.5x64
+          text at 60,17 size 76.5x30 lineBreaks=[] text="NAV-01" style.color="#1d1b20" style.fontSize=22.2 style.fontWeight=700 style.lineHeight=29.8
+          image at 16,20 size 24x24 fit="fill" src=[676 characters, f0f8b235e034]
+        view #content at 0,88 size 392.5x693
+          view #page at 0,0 size 392.5x693 scrollY=0
+            view #column at 0,0 size 392.5x590
+              view #nav_01 at 24,0 size 344.5x558
+                view at 0,16 size 344.5x21.5
+                  text #element_title at 69.5,0 size 275.5x21.5 lineBreaks=[] text="Top app bars" style.color="#1d1b20" style.fontSize=16 style.letterSpacing=0.15 style.lineHeight=21.5
+                  view #element_code at 0,0.5 size 57.5x20.5 style.backgroundColor="#121212" style.borderRadius=6.2
+                    text at 8,3 size 41.5x15 lineBreaks=[] text="NAV-01" style.color="#ffffff" style.fontFamily="monospace" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                text at 0,57.5 size 83x15 lineBreaks=[] text="MaterialToolbar" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                view #nav_01_small at 0,74.5 size 344.5x64 style.backgroundColor="#faf7f2" style.borderColor="#d6d0c7" style.borderRadius=16.5 style.borderWidth=1.1 style.clip=true
+                  view #nav_01_small_toolbar at 0,0 size 344.5x64
+                    view at 248.5,4 size 96x56
+                      view #nav_action_search at 0,4 size 48x48
+                        image at 12,12 size 24x24 fit="fill" src=[2196 characters, c10d135704a7]
+                      view #nav_action_more at 48,4 size 48x48
+                        image at 12,12 size 24x24 fit="fill" src=[900 characters, 25f23b645d4f]
+                    text at 60,17 size 67x30 lineBreaks=[] text="Orders" style.color="#1d1b20" style.fontSize=22.2 style.fontWeight=700 style.lineHeight=29.8
+                    image at 16,20 size 24x24 fit="fill" src=[408 characters, 1488d4d7a866]
+                  view at 0,0 size 344.5x64 style.borderColor="#d6d0c7" style.borderRadius=16.5 style.borderWidth=1.1
+                text at 0,146.5 size 156.5x15 lineBreaks=[] text="MaterialToolbar, titleCentered" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                view #nav_01_center at 0,163.5 size 344.5x64 style.backgroundColor="#faf7f2" style.borderColor="#d6d0c7" style.borderRadius=16.5 style.borderWidth=1.1 style.clip=true
+                  view #nav_01_center_toolbar at 0,0 size 344.5x64
+                    view at 248.5,4 size 96x56
+                      view #nav_action_search at 0,4 size 48x48
+                        image at 12,12 size 24x24 fit="fill" src=[2196 characters, c10d135704a7]
+                      view #nav_action_more at 48,4 size 48x48
+                        image at 12,12 size 24x24 fit="fill" src=[900 characters, 25f23b645d4f]
+                    text at 139,17 size 67x30 lineBreaks=[] text="Orders" style.color="#1d1b20" style.fontSize=22.2 style.fontWeight=700 style.lineHeight=29.8
+                    image at 16,20 size 24x24 fit="fill" src=[676 characters, f0f8b235e034]
+                  view at 0,0 size 344.5x64 style.borderColor="#d6d0c7" style.borderRadius=16.5 style.borderWidth=1.1
+                text at 0,235.5 size 179x15 lineBreaks=[] text="CollapsingToolbarLayout, medium" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                view #nav_01_medium at 0,252.5 size 344.5x112 style.backgroundColor="#faf7f2" style.borderColor="#d6d0c7" style.borderRadius=16.5 style.borderWidth=1.1 style.clip=true
+                  view #nav_01_medium_bar at 0,0 size 344.5x112 style.backgroundColor="#faf7f2"
+                    view #nav_01_medium_collapsing at 0,0 size 344.5x112
+                      view #nav_01_medium_toolbar at 0,0 size 344.5x64
+                        view at 248.5,4 size 96x56
+                          view #nav_action_search at 0,4 size 48x48
+                            image at 12,12 size 24x24 fit="fill" src=[2196 characters, c10d135704a7]
+                          view #nav_action_more at 48,4 size 48x48
+                            image at 12,12 size 24x24 fit="fill" src=[900 characters, 25f23b645d4f]
+                        image at 16,20 size 24x24 fit="fill" src=[676 characters, f0f8b235e034]
+                      text at 16,74 size 73x28 lineBreaks=[] text="Orders" style.color="#121212" style.fontSize=24 style.fontWeight=700 style.lineHeight=28.1
+                  view at 0,0 size 344.5x112 style.borderColor="#d6d0c7" style.borderRadius=16.5 style.borderWidth=1.1
+                text at 0,372.5 size 163.5x15 lineBreaks=[] text="CollapsingToolbarLayout, large" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                view #nav_01_large at 0,390 size 344.5x152 style.backgroundColor="#faf7f2" style.borderColor="#d6d0c7" style.borderRadius=16.5 style.borderWidth=1.1 style.clip=true
+                  view #nav_01_large_bar at 0,0 size 344.5x152 style.backgroundColor="#faf7f2"
+                    view #nav_01_large_collapsing at 0,0 size 344.5x152
+                      view #nav_01_large_toolbar at 0,0 size 344.5x64
+                        view at 248.5,4 size 96x56
+                          view #nav_action_search at 0,4 size 48x48
+                            image at 12,12 size 24x24 fit="fill" src=[2196 characters, c10d135704a7]
+                          view #nav_action_more at 48,4 size 48x48
+                            image at 12,12 size 24x24 fit="fill" src=[900 characters, 25f23b645d4f]
+                        image at 16,20 size 24x24 fit="fill" src=[676 characters, f0f8b235e034]
+                      text at 16,110 size 85x33 lineBreaks=[] text="Orders" style.color="#121212" style.fontSize=28 style.fontWeight=700 style.lineHeight=32.8
+                  view at 0,0 size 344.5x152 style.borderColor="#d6d0c7" style.borderRadius=16.5 style.borderWidth=1.1
+            view at 0,590 size 392.5x103.5
+    view at 0,781 size 392.5x48 style.backgroundColor="#1b1b1b80"

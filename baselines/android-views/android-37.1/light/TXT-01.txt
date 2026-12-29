@@ -1,0 +1,66 @@
+root at 0,0 size 411.5x914.5
+  view at 0,0 size 411.5x914.5 style.backgroundColor="#faf7f2" style.clip=true
+    view #action_bar_root at 0,0 size 411.5x914.5
+      view at 0,0 size 411.5x914.5 style.backgroundColor="#faf7f2"
+        view #toolbar at 0,24 size 411.5x64
+          text at 60,17 size 73x29.5 lineBreaks=[] text="TXT-01" style.color="#1d1b20" style.fontSize=22.1 style.fontWeight=700 style.lineHeight=29.7
+          image at 16,20 size 24x24 fit="fill" src=[844 characters, 5f33a8465266]
+        view #content at 0,88 size 411.5x802.5
+          view #page at 0,0 size 411.5x802.5 scrollY=0
+            view #column at 0,0 size 411.5x1615
+              view #txt_01 at 24,0 size 363.5x1583
+                view at 0,16 size 363.5x21.5
+                  text #element_title at 69.5,0 size 293.5x21.5 lineBreaks=[] text="TextView: type scale, color, alignment" style.color="#1d1b20" style.fontSize=16 style.fontWeight=600 style.letterSpacing=0.15 style.lineHeight=21.7
+                  view #element_code at 0,0.5 size 57.5x21 style.backgroundColor="#121212" style.borderRadius=6.1
+                    text at 8,3 size 41.5x15 lineBreaks=[] text="TXT-01" style.color="#ffffff" style.fontFamily="monospace" style.fontSize=11 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #element_note at 0,42 size 363.5x32.5 lineBreaks=[61] text="Each line takes one text appearance of the theme and nothing else: the 15 of the type scale, then their emphasized ones." style.color="#55504a" style.fontSize=12.2 style.letterSpacing=0.41 style.lineHeight=16
+                text #txt_01_display_large at 0,86.5 size 363.5x76 lineBreaks=[] text="displayLarge" style.color="#121212" style.fontSize=57.1 style.fontWeight=900 style.letterSpacing=-1.49 style.lineHeight=76.2
+                text #txt_01_display_medium at 0,162.5 size 363.5x60 lineBreaks=[] text="displayMedium" style.color="#121212" style.fontSize=45 style.fontWeight=900 style.letterSpacing=-0.99 style.lineHeight=59.8
+                text #txt_01_display_small at 0,222.5 size 363.5x48.5 lineBreaks=[] text="displaySmall" style.color="#121212" style.fontSize=36.2 style.fontWeight=800 style.letterSpacing=-0.51 style.lineHeight=48.4
+                text #txt_01_headline_large at 0,271 size 363.5x42.5 lineBreaks=[] text="headlineLarge" style.color="#49454f" style.fontSize=32 style.fontWeight=800 style.letterSpacing=-0.51 style.lineHeight=42.7
+                text #txt_01_headline_medium at 0,313.5 size 363.5x38 lineBreaks=[] text="headlineMedium" style.color="#1d1b20" style.fontSize=28.2 style.fontWeight=700 style.lineHeight=38.1
+                text #txt_01_headline_small at 0,351.5 size 363.5x32.5 lineBreaks=[] text="headlineSmall" style.color="#1d1b20" style.fontSize=24 style.fontWeight=700 style.lineHeight=32.4
+                text #txt_01_title_large at 0,384 size 363.5x29.5 lineBreaks=[] text="titleLarge" style.color="#1d1b20" style.fontSize=22.1 style.fontWeight=700 style.lineHeight=29.7
+                text #txt_01_title_medium at 0,413.5 size 363.5x21.5 lineBreaks=[] text="titleMedium" style.color="#1d1b20" style.fontSize=16 style.fontWeight=600 style.letterSpacing=0.15 style.lineHeight=21.7
+                text #txt_01_title_small at 0,435.5 size 363.5x19.5 lineBreaks=[] text="titleSmall" style.color="#1d1b20" style.fontSize=14.1 style.fontWeight=600 style.letterSpacing=0.1 style.lineHeight=19.4
+                text #txt_01_body_large at 0,455 size 363.5x21.5 lineBreaks=[] text="bodyLarge" style.color="#1d1b20" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.7
+                text #txt_01_body_medium at 0,476.5 size 363.5x19.5 lineBreaks=[] text="bodyMedium" style.color="#1d1b20" style.fontSize=14.1 style.letterSpacing=0.25 style.lineHeight=19.4
+                text #txt_01_body_small at 0,496 size 363.5x16.5 lineBreaks=[] text="bodySmall" style.color="#49454f" style.fontSize=12.2 style.letterSpacing=0.41 style.lineHeight=16.4
+                text #txt_01_label_large at 0,512.5 size 363.5x19.5 lineBreaks=[] text="labelLarge" style.color="#1d1b20" style.fontSize=14.1 style.fontWeight=600 style.letterSpacing=0.51 style.lineHeight=19.4
+                text #txt_01_label_medium at 0,532 size 363.5x16.5 lineBreaks=[] text="labelMedium" style.color="#49454f" style.fontSize=12.2 style.fontWeight=500 style.letterSpacing=0.51 style.lineHeight=16.4
+                text #txt_01_label_small at 0,548 size 363.5x15 lineBreaks=[] text="labelSmall" style.color="#49454f" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=14.9
+                text at 0,571 size 65x15 lineBreaks=[] text="Emphasized" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #txt_01_display_large_emphasized at 0,588 size 363.5x76 lineBreaks=[] text="displayLarg…" style.color="#49454f" style.fontSize=57.1 style.fontWeight=500 style.lineHeight=76.2
+                text #txt_01_display_medium_emphasized at 0,664 size 363.5x60 lineBreaks=[] text="displayMedium…" style.color="#49454f" style.fontSize=45 style.fontWeight=500 style.lineHeight=59.8
+                text #txt_01_display_small_emphasized at 0,724 size 363.5x48.5 lineBreaks=[] text="displaySmallEmphas…" style.color="#49454f" style.fontSize=36.2 style.fontWeight=500 style.lineHeight=48.4
+                text #txt_01_headline_large_emphasized at 0,772 size 363.5x42.5 lineBreaks=[] text="headlineLargeEmphasiz…" style.color="#49454f" style.fontSize=32 style.fontWeight=500 style.lineHeight=42.7
+                text #txt_01_headline_medium_emphasized at 0,815 size 363.5x38 lineBreaks=[] text="headlineMediumEmphasiz…" style.color="#1d1b20" style.fontSize=28.2 style.fontWeight=500 style.lineHeight=38.1
+                text #txt_01_headline_small_emphasized at 0,853 size 363.5x32.5 lineBreaks=[] text="headlineSmallEmphasized" style.color="#1d1b20" style.fontSize=24 style.fontWeight=500 style.lineHeight=32.4
+                text #txt_01_title_large_emphasized at 0,885.5 size 363.5x29.5 lineBreaks=[] text="titleLargeEmphasized" style.color="#1d1b20" style.fontSize=22.1 style.fontWeight=500 style.lineHeight=29.7
+                text #txt_01_title_medium_emphasized at 0,915 size 363.5x21.5 lineBreaks=[] text="titleMediumEmphasized" style.color="#1d1b20" style.fontSize=16 style.fontWeight=700 style.letterSpacing=0.15 style.lineHeight=21.7
+                text #txt_01_title_small_emphasized at 0,937 size 363.5x19.5 lineBreaks=[] text="titleSmallEmphasized" style.color="#1d1b20" style.fontSize=14.1 style.fontWeight=700 style.letterSpacing=0.1 style.lineHeight=19.4
+                text #txt_01_body_large_emphasized at 0,956 size 363.5x21.5 lineBreaks=[] text="bodyLargeEmphasized" style.color="#1d1b20" style.fontSize=16 style.fontWeight=500 style.letterSpacing=0.15 style.lineHeight=21.7
+                text #txt_01_body_medium_emphasized at 0,978 size 363.5x19.5 lineBreaks=[] text="bodyMediumEmphasized" style.color="#1d1b20" style.fontSize=14.1 style.fontWeight=500 style.letterSpacing=0.25 style.lineHeight=19.4
+                text #txt_01_body_small_emphasized at 0,997.5 size 363.5x16.5 lineBreaks=[] text="bodySmallEmphasized" style.color="#49454f" style.fontSize=12.2 style.fontWeight=500 style.letterSpacing=0.41 style.lineHeight=16.4
+                text #txt_01_label_large_emphasized at 0,1013.5 size 363.5x19.5 lineBreaks=[] text="labelLargeEmphasized" style.color="#1d1b20" style.fontSize=14.1 style.fontWeight=700 style.letterSpacing=0.1 style.lineHeight=19.4
+                text #txt_01_label_medium_emphasized at 0,1033 size 363.5x16.5 lineBreaks=[] text="labelMediumEmphasized" style.color="#49454f" style.fontSize=12.2 style.fontWeight=700 style.letterSpacing=0.51 style.lineHeight=16.4
+                text #txt_01_label_small_emphasized at 0,1049.5 size 363.5x15 lineBreaks=[] text="labelSmallEmphasized" style.color="#49454f" style.fontSize=11 style.fontWeight=700 style.letterSpacing=0.5 style.lineHeight=14.9
+                text at 0,1072.5 size 34.5x15 lineBreaks=[] text="Colors" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #txt_01_color_on_surface at 0,1089 size 82.5x21.5 lineBreaks=[] text="On surface" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.7
+                text #txt_01_color_primary at 0,1111 size 58.5x21.5 lineBreaks=[] text="Primary" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.7
+                text #txt_01_color_accent at 0,1132.5 size 52x21.5 lineBreaks=[] text="Accent" style.color="#ff4b1f" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.7
+                text #txt_01_color_muted at 0,1154.5 size 48x21.5 lineBreaks=[] text="Muted" style.color="#55504a" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.7
+                text #txt_01_color_error at 0,1176 size 36x21.5 lineBreaks=[] text="Error" style.color="#b3261e" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.7
+                text at 0,1205.5 size 54.5x15 lineBreaks=[] text="Alignment" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #txt_01_align_start at 0,1222.5 size 363.5x21.5 lineBreaks=[] text="Start" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.7
+                text #txt_01_align_center at 0,1244 size 363.5x21.5 lineBreaks=[] text="Center" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.7 style.textAlign="center"
+                text #txt_01_align_end at 0,1266 size 363.5x21.5 lineBreaks=[] text="End" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.7 style.textAlign="right"
+                text #txt_01_align_justify at 0,1287.5 size 363.5x93.5 lineBreaks=[48,93,136] text="The court sneaker returns in full-grain leather with a stitched cupsole, a padded collar and waxed cotton laces. Made in small batches, numbered by hand." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24 style.textAlign="justify"
+                text at 0,1389.5 size 215.5x15 lineBreaks=[] text="A hint, shown while the view has no text" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #txt_01_hint at 0,1406 size 148.5x21.5 text="No delivery note yet" style.color="#55504a" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.7
+                text at 0,1436 size 146x15 lineBreaks=[] text="<android.widget.TextView>" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #txt_01_platform at 0,1452.5 size 153x21.5 lineBreaks=[] text="The platform's class" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.7
+                text at 0,1482.5 size 279x15 lineBreaks=[] text="<androidx.appcompat.widget.AppCompatTextView>" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #txt_01_appcompat at 0,1499 size 166.5x21.5 lineBreaks=[] text="The AppCompat class" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.7
+                text at 0,1529 size 309.5x15 lineBreaks=[] text="<TextView>, which the inflater makes a MaterialTextView" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #txt_01_material at 0,1545.5 size 139x21.5 lineBreaks=[] text="The Material class" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.7

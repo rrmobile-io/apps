@@ -1,0 +1,55 @@
+root at 0,0 size 392.5x829
+  view at 0,0 size 392.5x829 style.backgroundColor="#faf7f2" style.clip=true
+    view #action_bar_root at 0,0 size 392.5x829
+      view at 0,0 size 392.5x829 style.backgroundColor="#faf7f2"
+        view #toolbar at 0,24 size 392.5x64
+          text at 60,17 size 71.5x30 lineBreaks=[] text="LAY-01" style.color="#1d1b20" style.fontSize=22.2 style.fontWeight=700 style.lineHeight=29.8
+          image at 16,20 size 24x24 fit="fill" src=[676 characters, f0f8b235e034]
+        view #content at 0,88 size 392.5x693
+          view #page at 0,0 size 392.5x693 scrollY=0
+            view #column at 0,0 size 392.5x635.5
+              view #lay_01 at 24,0 size 344.5x603.5
+                view at 0,16 size 344.5x21.5
+                  text #element_title at 69.5,0 size 275.5x21.5 lineBreaks=[] text="FrameLayout" style.color="#1d1b20" style.fontSize=16 style.letterSpacing=0.15 style.lineHeight=21.5
+                  view #element_code at 0,0.5 size 57.5x20.5 style.backgroundColor="#121212" style.borderRadius=6.2
+                    text at 8,3 size 41.5x15 lineBreaks=[] text="LAY-01" style.color="#ffffff" style.fontFamily="monospace" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                text at 0,57.5 size 243.5x15 lineBreaks=[] text="Nine children, each with its own layout_gravity" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                view #lay_01_alignments at 0,74.5 size 344.5x152 style.borderColor="#d6d0c7" style.borderRadius=10.7 style.borderWidth=1.1
+                  view at 8,8 size 65.5x24 style.backgroundColor="#e7e2da" style.borderRadius=10
+                    text at 8,4 size 49.5x16 lineBreaks=[] text="top|start" style.color="#121212" style.fontSize=12 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+                  view at 135,8 size 74.5x24 style.backgroundColor="#ffe1d6" style.borderRadius=10
+                    text at 8,4 size 58.5x16 lineBreaks=[] text="top|center" style.color="#3a0f00" style.fontSize=12 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+                  view at 277.5,8 size 59.5x24 style.backgroundColor="#5e5a55" style.borderRadius=10
+                    text at 8,4 size 43.5x16 lineBreaks=[] text="top|end" style.color="#ffffff" style.fontSize=12 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+                  view at 8,64 size 83x24 style.backgroundColor="#2b2927" style.borderRadius=10
+                    text at 8,4 size 67x16 lineBreaks=[] text="center|start" style.color="#f3efe9" style.fontSize=12 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+                  view at 146,64 size 52.5x24 style.backgroundColor="#e7e2da" style.borderRadius=10
+                    text at 8,4 size 36.5x16 lineBreaks=[] text="center" style.color="#121212" style.fontSize=12 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+                  view at 260,64 size 76.5x24 style.backgroundColor="#ffe1d6" style.borderRadius=10
+                    text at 8,4 size 60.5x16 lineBreaks=[] text="center|end" style.color="#3a0f00" style.fontSize=12 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+                  view at 8,120 size 88x24 style.backgroundColor="#5e5a55" style.borderRadius=10
+                    text at 8,4 size 72x16 lineBreaks=[] text="bottom|start" style.color="#ffffff" style.fontSize=12 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+                  view at 123.5,120 size 97x24 style.backgroundColor="#2b2927" style.borderRadius=10
+                    text at 8,4 size 81x16 lineBreaks=[] text="bottom|center" style.color="#f3efe9" style.fontSize=12 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+                  view at 255,120 size 82x24 style.backgroundColor="#e7e2da" style.borderRadius=10
+                    text at 8,4 size 66x16 lineBreaks=[] text="bottom|end" style.color="#121212" style.fontSize=12 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+                text at 0,234.5 size 240x15 lineBreaks=[] text="Children overlap. The last one is drawn on top" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                view #lay_01_overlap at 0,251.5 size 160x144
+                  view at 0,0 size 88x88 style.backgroundColor="#e7e2da" style.borderRadius=10
+                    text at 8,36 size 72x16 lineBreaks=[] text="1" style.color="#121212" style.fontSize=12 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+                  view at 36,28 size 88x88 style.backgroundColor="#ffe1d6" style.borderRadius=10
+                    text at 8,36 size 72x16 lineBreaks=[] text="2" style.color="#3a0f00" style.fontSize=12 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+                  view at 72,56 size 88x88 style.backgroundColor="#2b2927" style.borderRadius=10
+                    text at 8,36 size 72x16 lineBreaks=[] text="3" style.color="#f3efe9" style.fontSize=12 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+                text at 0,403.5 size 344.5x31 lineBreaks=[61] text="Two children with match_parent, a fill under the text and an outline over it, take their size from the text" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=16
+                view #lay_01_match at 0,436.5 size 261.5x45.5
+                  view #lay_01_match_fill at 0,0 size 261.5x45.5 style.backgroundColor="#ffe1d6" style.borderRadius=10.2
+                  text #lay_01_match_text at 16,12 size 229.5x21.5 lineBreaks=[] text="The frame is as big as this text" style.color="#3a0f00" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.5
+                  view #lay_01_match_outline at 0,0 size 261.5x45.5 style.borderColor="#ff4b1f" style.borderRadius=10.7 style.borderWidth=1.1
+                text at 0,490 size 344.5x31 lineBreaks=[64] text="android:foreground with foregroundGravity top|right: a drawable over the children" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=16
+                view #lay_01_foreground at 0,523.5 size 160x64
+                  view at 0,0 size 160x64 style.backgroundColor="#e7e2da" style.borderRadius=10
+                    text at 8,24 size 144x16 lineBreaks=[] text="The only child" style.color="#121212" style.fontSize=12 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+                  view at 136,0 size 24x24 style.backgroundColor="#ff4b1f" style.borderRadius=12
+            view at 0,635.5 size 392.5x58
+    view at 0,781 size 392.5x48 style.backgroundColor="#1b1b1b80"

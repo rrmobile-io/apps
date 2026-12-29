@@ -1,0 +1,83 @@
+root at 0,0 size 392.5x829
+  view at 0,0 size 392.5x829 style.backgroundColor="#faf7f2" style.clip=true
+    view #action_bar_root at 0,0 size 392.5x829
+      view at 0,0 size 392.5x829 style.backgroundColor="#faf7f2"
+        view #toolbar at 0,24 size 392.5x64
+          text at 60,17 size 74x30 lineBreaks=[] text="TXT-04" style.color="#1d1b20" style.fontSize=22.2 style.fontWeight=700 style.lineHeight=29.8
+          image at 16,20 size 24x24 fit="fill" src=[676 characters, f0f8b235e034]
+        view #content at 0,88 size 392.5x693
+          view #page at 0,0 size 392.5x693 scrollY=0
+            view #column at 0,0 size 392.5x1740.5
+              view #txt_04 at 24,0 size 344.5x1708.5
+                view at 0,16 size 344.5x21.5
+                  text #element_title at 69.5,0 size 275.5x21.5 lineBreaks=[] text="TextView: several styles in one string" style.color="#1d1b20" style.fontSize=16 style.letterSpacing=0.15 style.lineHeight=21.5
+                  view #element_code at 0,0.5 size 57.5x20.5 style.backgroundColor="#121212" style.borderRadius=6.2
+                    text at 8,3 size 41.5x15 lineBreaks=[] text="TXT-04" style.color="#ffffff" style.fontFamily="monospace" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #element_note at 0,41.5 size 344.5x48 lineBreaks=[60,119] text="One text view can hold many styles. Character spans style a few letters; paragraph spans indent, align and space whole paragraphs, and draw bullets and bars that are not letters." style.color="#55504a" style.fontSize=12 style.letterSpacing=0.4 style.lineHeight=16
+                text at 0,109.5 size 155x15 lineBreaks=[] text="Character spans in one string" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #txt_04_styles at 0,126.5 size 344.5x84.5 lineBreaks=[44,84] spans=[{"start":8,"end":12,"style":{"fontWeight":700}},{"start":14,"end":20,"style":{"fontStyle":"italic"}},{"start":22,"end":29,"style":{"color":"#ff4b1f"}},{"start":31,"end":42,"style":{"backgroundColor":"#ffe1d6"}},{"start":44,"end":54,"style":{"textDecoration":"underline"}},{"start":56,"end":70,"style":{"textDecoration":"line-through"}},{"start":73,"end":74,"style":{"fontSize":10,"letterSpacing":0.31}},{"start":80,"end":81,"style":{"fontSize":10,"letterSpacing":0.31}},{"start":84,"end":90,"style":{"fontSize":22.4,"letterSpacing":0.7}},{"start":95,"end":104,"style":{"fontFamily":"monospace"}}] text="Normal, bold, italic, colored, highlighted, underlined, struck through, x2 and H2O, larger and monospace." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+                text at 0,219.5 size 157.5x15 lineBreaks=[] text="Paragraph spans in one string" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                view #txt_04_paragraphs at 0,236.5 size 344.5x204.5
+                  text at 14,0 size 330.5x26 lineBreaks=[] text="Full-grain leather" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=26.2
+                  view at 0,12 size 2.5x2.5 style.backgroundColor="#121212" style.borderRadius=1.3
+                  text at 14,26 size 330.5x24 lineBreaks=[] text="Stitched cupsole" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+                  view at 0,37 size 2.5x2.5 style.backgroundColor="#121212" style.borderRadius=1.3
+                  view at 0,50 size 0.5x24 style.backgroundColor="#ff4b1f"
+                  text at 1.5,50 size 343.5x24 lineBreaks=[] text="A quoted paragraph with a bar at its start." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+                  text at 28,74 size 316.5x24 lineBreaks=[] text="An indented paragraph: its first line starts " style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+                  text at 0,98 size 344.5x24 lineBreaks=[] text="further in than the lines that follow it." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+                  text at 0,122 size 344.5x24 lineBreaks=[] text="A centered paragraph." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24 style.textAlign="center"
+                  text at 0,146 size 344.5x58.5 lineBreaks=[44] text="A paragraph with a taller line height, long enough to wrap to a second line." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=39.3
+                text at 0,449 size 121x15 lineBreaks=[] text="Built by Html.fromHtml" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                view #txt_04_html at 0,466 size 344.5x154
+                  text at 0,0 size 344.5x86.5 lineBreaks=[38,78] spans=[{"start":24,"end":28,"style":{"fontWeight":700}},{"start":30,"end":36,"style":{"fontStyle":"italic"}},{"start":38,"end":48,"style":{"textDecoration":"underline"}},{"start":50,"end":64,"style":{"textDecoration":"line-through"}},{"start":66,"end":69,"style":{"fontSize":20,"letterSpacing":0.63}},{"start":71,"end":76,"style":{"fontSize":12.8,"letterSpacing":0.4}},{"start":78,"end":87,"style":{"fontFamily":"monospace"}},{"start":90,"end":91,"style":{"fontSize":12.8,"letterSpacing":0.4}},{"start":97,"end":98,"style":{"fontSize":12.8,"letterSpacing":0.4}}] text="Built by Html.fromHtml: bold, italic, underlined, struck through, big, small, monospace, x2 and H2O." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+                  view at 0,86.5 size 0.5x24 style.backgroundColor="#0000ff"
+                  text at 1.5,86.5 size 343.5x24 lineBreaks=[] text="A quoted paragraph." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+                  text at 3,110.5 size 342x24 lineBreaks=[] text="First item" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+                  view at 0,121 size 2.5x2.5 style.backgroundColor="#121212" style.borderRadius=1.3
+                  text at 3,134.5 size 342x19.5 lineBreaks=[] text="Second item" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=19.3
+                  view at 0,143 size 2.5x2.5 style.backgroundColor="#121212" style.borderRadius=1.3
+                text at 0,628 size 170x15 lineBreaks=[] text="A string resource with style tags" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #txt_04_resource at 0,645 size 344.5x45.5 lineBreaks=[41] spans=[{"start":24,"end":28,"style":{"fontWeight":700}},{"start":30,"end":36,"style":{"fontStyle":"italic"}},{"start":41,"end":51,"style":{"textDecoration":"underline"}}] text="From a string resource: bold, italic and underlined tags." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+                text at 0,706.5 size 130x15 lineBreaks=[] text="Each span class by itself" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                text at 0,731.5 size 81x15 lineBreaks=[] text="StyleSpan, bold" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #txt_04_style_bold at 0,748.5 size 344.5x21.5 lineBreaks=[] spans=[{"start":2,"end":6,"style":{"fontWeight":700}}] text="A bold word in a sentence." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.5
+                text at 0,778 size 84.5x15 lineBreaks=[] text="StyleSpan, italic" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #txt_04_style_italic at 0,795.5 size 344.5x21.5 lineBreaks=[] spans=[{"start":3,"end":9,"style":{"fontStyle":"italic"}}] text="An italic word in a sentence." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.5
+                text at 0,824.5 size 115x15 lineBreaks=[] text="ForegroundColorSpan" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #txt_04_foreground at 0,842 size 344.5x21.5 lineBreaks=[] spans=[{"start":2,"end":9,"style":{"color":"#ff4b1f"}}] text="A colored word in a sentence." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.5
+                text at 0,871.5 size 117.5x15 lineBreaks=[] text="BackgroundColorSpan" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #txt_04_background at 0,888.5 size 344.5x21.5 lineBreaks=[] spans=[{"start":2,"end":13,"style":{"backgroundColor":"#ffe1d6"}}] text="A highlighted word in a sentence." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.5
+                text at 0,918 size 76.5x15 lineBreaks=[] text="UnderlineSpan" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #txt_04_underline at 0,935 size 344.5x21.5 lineBreaks=[] spans=[{"start":3,"end":13,"style":{"textDecoration":"underline"}}] text="An underlined word in a sentence." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.5
+                text at 0,964.5 size 98x15 lineBreaks=[] text="StrikethroughSpan" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #txt_04_strikethrough at 0,981.5 size 344.5x21.5 lineBreaks=[] spans=[{"start":2,"end":16,"style":{"textDecoration":"line-through"}}] text="A struck through word in a sentence." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.5
+                text at 0,1011 size 87.5x15 lineBreaks=[] text="SuperscriptSpan" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #txt_04_superscript at 0,1028 size 344.5x21.5 lineBreaks=[] text="Area in m2, with the 2 raised." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.5
+                text at 0,1057.5 size 76.5x15 lineBreaks=[] text="SubscriptSpan" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #txt_04_subscript at 0,1074.5 size 344.5x21.5 lineBreaks=[] text="Water is H2O, with the 2 lowered." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.5
+                text at 0,1104 size 90.5x15 lineBreaks=[] text="RelativeSizeSpan" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #txt_04_relative_size at 0,1121 size 344.5x32 lineBreaks=[] spans=[{"start":2,"end":8,"style":{"fontSize":24,"letterSpacing":0.75}}] text="A larger word in a sentence." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=32
+                text at 0,1161 size 74x15 lineBreaks=[] text="TypefaceSpan" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #txt_04_typeface at 0,1178 size 344.5x21.5 lineBreaks=[] spans=[{"start":2,"end":11,"style":{"fontFamily":"monospace"}}] text="A monospace word in a sentence." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.5
+                text at 0,1207.5 size 111.5x15 lineBreaks=[] text="TextAppearanceSpan" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #txt_04_text_appearance at 0,1224.5 size 344.5x21.5 lineBreaks=[] spans=[{"start":14,"end":29,"style":{"color":"#ff4b1f"}}] text="A word with a text appearance of its own." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.5
+                text at 0,1254 size 56.5x15 lineBreaks=[] text="BulletSpan" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                view #txt_04_bullet at 0,1271.5 size 344.5x45.5
+                  text at 14,0 size 330.5x26 lineBreaks=[] text="Full-grain leather" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=26.2
+                  view at 0,12 size 2.5x2.5 style.backgroundColor="#121212" style.borderRadius=1.3
+                  text at 14,26 size 330.5x19.5 lineBreaks=[] text="Stitched cupsole" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=19.3
+                  view at 0,34.5 size 2.5x2.5 style.backgroundColor="#121212" style.borderRadius=1.3
+                text at 0,1324.5 size 57.5x15 lineBreaks=[] text="QuoteSpan" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                view #txt_04_quote at 0,1342 size 344.5x21.5
+                  view at 0,0 size 0.5x21.5 style.backgroundColor="#ff4b1f"
+                  text at 1.5,0 size 343.5x21.5 lineBreaks=[] text="Made in small batches, numbered by hand." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.5
+                text at 0,1371.5 size 155x15 lineBreaks=[] text="LeadingMarginSpan.Standard" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                view #txt_04_leading_margin at 0,1388.5 size 344.5x93.5
+                  text at 32,0 size 312.5x26 lineBreaks=[] text="The court sneaker returns in full-grain " style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=26.2
+                  text at 12,26 size 332.5x67.5 lineBreaks=[42,81] text="leather with a stitched cupsole, a padded collar and waxed cotton laces. Made in small batches, numbered by hand." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+                text at 0,1490 size 130.5x15 lineBreaks=[] text="AlignmentSpan.Standard" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #txt_04_alignment at 0,1507 size 344.5x21.5 lineBreaks=[] text="Aligned to the opposite edge by a span." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=21.5 style.textAlign="right"
+                text at 0,1536.5 size 133.5x15 lineBreaks=[] text="LineHeightSpan.Standard" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                text #txt_04_line_height at 0,1553.5 size 344.5x139.5 lineBreaks=[48,93,136] text="The court sneaker returns in full-grain leather with a stitched cupsole, a padded collar and waxed cotton laces. Made in small batches, numbered by hand." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=39.3
+    view at 0,781 size 392.5x48 style.backgroundColor="#1b1b1b80"

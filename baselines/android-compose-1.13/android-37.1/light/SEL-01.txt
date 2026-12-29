@@ -1,0 +1,43 @@
+root at 0,0 size 411.5x914.5
+  view at 0,0 size 411.5x914.5 style.backgroundColor="#fafafa" style.clip=true
+    view at 0,0 size 411.5x914.5 style.backgroundColor="#faf7f2" style.clip=true
+      view at 0,0 size 411.5x914.5
+        view at 0,0 size 411.5x88
+          image at 0,0 size 411.5x88 vector=[110 characters, 0113c32ed76f]
+          view at 0,24 size 411.5x64 style.clip=true
+            view at 8.5,12 size 40x40 style.borderRadius=20 style.clip=true
+              image at 8,8 size 24x24 vector=[156 characters, a808d2687d71]
+            text at 56.5,18 size 71x28 lineBreaks=[] text="SEL-01" style.color="#121212" style.fontSize=22 style.fontWeight=700 style.lineHeight=28
+        view at 0,88 size 411.5x802.5 scrollY=0 style.clip=true
+          view #SEL-01 at 24,0 size 363.5x387.5
+            view at 0,16 size 282x24
+              text at 70,0 size 212x24 lineBreaks=[] text="Checkbox, TriStateCheckbox" style.color="#121212" style.fontSize=16 style.fontWeight=600 style.letterSpacing=0.2 style.lineHeight=24
+              view at 0,1 size 58x22 style.backgroundColor="#121212" style.borderRadius=6 style.clip=true
+                text at 8,3 size 42x16 lineBreaks=[] text="SEL-01" style.color="#ffffff" style.fontFamily="monospace" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            text at 0,60 size 355.5x16 lineBreaks=[] text="Checked and unchecked. A checkbox alone has no text, only a state" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view at 0,78 size 96x48
+              checkbox #SEL-01-first at 14,14 size 20x20 checked=true
+                image at 0,0 size 20x20 vector=[303 characters, f1ef97c078a4]
+              checkbox #SEL-01-second at 62,14 size 20x20 checked=false
+                image at 0,0 size 20x20 vector=[251 characters, 5d9eb72ac10a]
+            text at 0,134 size 237x16 lineBreaks=[] text="Disabled: checked, unchecked, indeterminate" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view at 0,152 size 145x48.5
+              image at 14,14 size 20x20 vector=[305 characters, 99e8027e4b3c]
+              image at 62.5,14 size 20x20 vector=[253 characters, e18e36dcfa99]
+              image at 111,14 size 20x20 vector=[304 characters, eed06def89a2]
+            text at 0,208.5 size 275x16 lineBreaks=[] text="TriStateCheckbox: a parent that follows two children" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view #SEL-01-parent at 0,226.5 size 363.5x48.5
+              text at 40,12 size 129x24 lineBreaks=[] text="All order updates" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+              checkbox at 2,14 size 20x20 checked=false
+                image at 0,0 size 20x20 vector=[302 characters, 6fdb43ae8546]
+              view at 24,24.5 size 16x0
+            view #SEL-01-email at 0,274.5 size 363.5x48.5
+              text at 72,12 size 64.5x24 lineBreaks=[] text="By email" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+              checkbox at 34,14 size 20x20 checked=true
+                image at 0,0 size 20x20 vector=[303 characters, f1ef97c078a4]
+              view at 56,24.5 size 16x0
+            view #SEL-01-texts at 0,323 size 363.5x48.5
+              text at 72,12 size 125.5x24 lineBreaks=[] text="By text message" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+              checkbox at 34,14 size 20x20 checked=false
+                image at 0,0 size 20x20 vector=[251 characters, 5d9eb72ac10a]
+              view at 56,24.5 size 16x0

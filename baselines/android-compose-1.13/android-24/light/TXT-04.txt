@@ -1,0 +1,18 @@
+root at 0,0 size 392.5x829
+  view at 0,0 size 392.5x829 style.backgroundColor="#fafafa" style.clip=true
+    view at 0,0 size 392.5x829 style.backgroundColor="#faf7f2" style.clip=true
+      view at 0,0 size 392.5x829
+        view at 0,0 size 392.5x88
+          image at 0,0 size 392.5x88 vector=[110 characters, 62535a54cb92]
+          view at 0,24 size 392.5x64 style.clip=true
+            view at 8,12 size 40x40 style.borderRadius=20 style.clip=true
+              image at 8,8 size 24x24 vector=[156 characters, a808d2687d71]
+            text at 56,18 size 71.5x28 lineBreaks=[] text="TXT-04" style.color="#121212" style.fontSize=22 style.fontWeight=700 style.lineHeight=28
+        view at 0,88 size 392.5x693 scrollY=0 style.clip=true
+          view #TXT-04 at 24,0 size 344.5x172
+            view at 0,16 size 316.5x24
+              text at 70,0 size 247x24 lineBreaks=[] text="Text: several styles in one string" style.color="#121212" style.fontSize=16 style.fontWeight=600 style.letterSpacing=0.2 style.lineHeight=24
+              view at 0,1 size 58x22 style.backgroundColor="#121212" style.borderRadius=6 style.clip=true
+                text at 8,3 size 42x16 lineBreaks=[] text="TXT-04" style.color="#ffffff" style.fontFamily="monospace" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            text at 0,52 size 344.5x104 lineBreaks=[44,83,127] spans=[{"start":8,"end":12,"style":{"fontWeight":700}},{"start":14,"end":20,"style":{"fontStyle":"italic"}},{"start":22,"end":29,"style":{"color":"#ff4b1f"}},{"start":31,"end":42,"style":{"backgroundColor":"#ffe1d6"}},{"start":44,"end":54,"style":{"textDecoration":"underline"}},{"start":56,"end":70,"style":{"textDecoration":"line-through"}},{"start":73,"end":74,"style":{"fontSize":10}},{"start":80,"end":81,"style":{"fontSize":10}}] text="Normal, bold, italic, colored, highlighted, underlined, struck through, x2 and H2O.A second paragraph, aligned to the end with its own line height." style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+    view at 0,781 size 392.5x48 style.backgroundColor="#1b1b1b80"
