@@ -101,7 +101,11 @@ function rows(folder, app) {
     `package io.rrmobile.apps.rows\n\n/** Written by scripts/create.mjs. */\nval Rows: List<Row> = listOf(\n${lines.join("\n")}\n)\n`,
   );
   // What a test has to know: the rows, and the texts that their masked fields hold.
-  const about = kept.map((one) => ({ id: one.row, masked: one.masked?.split(" | ") ?? [] }));
+  const about = kept.map((one) => ({
+    id: one.row,
+    title: one.title,
+    masked: one.masked?.split(" | ") ?? [],
+  }));
   return { kept, left, about };
 }
 

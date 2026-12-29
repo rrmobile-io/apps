@@ -1,6 +1,6 @@
 // What a run left in results/, and what it means next to the approved baselines.
 import { spawnSync } from "node:child_process";
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { lines, texts, tree } from "./tree.mjs";
@@ -33,7 +33,8 @@ export function options(known) {
   return { app, ...found, rows: found.rows?.split(",") };
 }
 
-export const resultsOf = (app, device) => join(root, "results", app, device, MODE);
+export const resultsOf = (app, device, results = join(root, "results")) =>
+  join(results, app, device, MODE);
 const baselineOf = (folder, app, device, row) => join(folder, app, device, MODE, `${row}.txt`);
 export const read = (file) => readFileSync(file, "utf8");
 
@@ -98,27 +99,44 @@ export function judge(folder, { id, masked }, against) {
   return { status: "changed", diff: difference(against, file) };
 }
 
-function difference(before, after) {
-  const { stdout } = spawnSync(
+const diff = (before, after, around) =>
+  spawnSync(
     "git",
-    ["diff", "--no-index", "--no-color", "--no-ext-diff", "-U1", "--", before, after],
+    ["diff", "--no-index", "--no-color", "--no-ext-diff", `-U${around}`, "--", before, after],
     { encoding: "utf8", maxBuffer: 64 * 1024 * 1024 },
-  );
-  return stdout.split("\n").slice(4).join("\n").trimEnd();
+  ).stdout;
+
+const difference = (before, after) =>
+  diff(before, after, 1).split("\n").slice(4).join("\n").trimEnd();
+
+/** The numbers of the lines that only one of two files has, counted from 0. */
+export function differing(before, after) {
+  const found = { before: [], after: [] };
+  const from = (start, count = "1") => Array.from({ length: +count }, (_, i) => +start - 1 + i);
+  const places = /^@@ -(\d+)(?:,(\d+))? \+(\d+)(?:,(\d+))? @@/gm;
+  for (const [, a, b, c, d] of diff(before, after, 0).matchAll(places)) {
+    found.before.push(...from(a, b));
+    found.after.push(...from(c, d));
+  }
+  return found;
 }
 
 /** Compares every row of a run, writes report.md beside the recordings and gives back the verdicts. */
-export function compare(app, device, baselines) {
-  const folder = resultsOf(app, device);
+export function compare(app, device, baselines, results) {
+  const folder = resultsOf(app, device, results);
   if (!existsSync(join(folder, "run.json"))) fail(`There is no run of ${app} on ${device}`);
   const run = JSON.parse(read(join(folder, "run.json")));
+  // They become a part of paths, and the file may have been downloaded.
+  for (const { id } of run.rows) if (!/^[A-Z0-9-]+$/.test(id)) throw new Error(`"${id}" is no row`);
   const verdicts = run.rows.map((row) => ({
     row: row.id,
     ...(row.problem ?? judge(folder, row, baseline(baselines, app, device, row.id).file)),
   }));
   if (run.whole) {
     const kept = dirname(baselineOf(baselines, app, device, "row"));
-    for (const file of existsSync(kept) ? readdirSync(kept).sort() : []) {
+    const files = existsSync(kept) ? readdirSync(kept).sort() : [];
+    // Its recording is beside it.
+    for (const file of files.filter((one) => one.endsWith(".txt"))) {
       const row = file.replace(/\.txt$/, "");
       if (!run.rows.some((one) => one.id === row))
         verdicts.push({
@@ -163,9 +181,4 @@ export function show({ folder, verdicts }) {
     console.log(`${status.padEnd(9)} ${row}${why ? `  (${why})` : ""}`);
   console.log(`\n${join(folder, "report.md")}`);
   if (verdicts.some((one) => one.status !== "same")) process.exitCode = 1;
-}
-
-export function save(file, text) {
-  mkdirSync(dirname(file), { recursive: true });
-  writeFileSync(file, text);
 }
