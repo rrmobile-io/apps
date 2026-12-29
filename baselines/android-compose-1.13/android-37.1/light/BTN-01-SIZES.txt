@@ -1,0 +1,46 @@
+root at 0,0 size 411.5x914.5
+  view at 0,0 size 411.5x914.5 style.backgroundColor="#fafafa" style.clip=true
+    view at 0,0 size 411.5x914.5 style.backgroundColor="#faf7f2" style.clip=true
+      view at 0,0 size 411.5x914.5
+        view at 0,0 size 411.5x88
+          image at 0,0 size 411.5x88 vector=[110 characters, 0113c32ed76f]
+          view at 0,24 size 411.5x64 style.clip=true
+            view at 8.5,12 size 40x40 style.borderRadius=20 style.clip=true
+              image at 8,8 size 24x24 vector=[156 characters, a808d2687d71]
+            text at 56.5,18 size 143x28 lineBreaks=[] text="BTN-01-SIZES" style.color="#121212" style.fontSize=22 style.fontWeight=700 style.lineHeight=28
+        view at 0,88 size 411.5x802.5 scrollY=0 style.clip=true
+          view #BTN-01-SIZES at 24,0 size 363.5x624
+            view at 0,16 size 363.5x48
+              text at 111.5,0 size 252x48 lineBreaks=[33] text="Button: the expressive sizes and shapes" style.color="#121212" style.fontSize=16 style.fontWeight=600 style.letterSpacing=0.2 style.lineHeight=24
+              view at 0,13 size 99.5x22 style.backgroundColor="#121212" style.borderRadius=6 style.clip=true
+                text at 8,3 size 83.5x16 lineBreaks=[] text="BTN-01-SIZES" style.color="#ffffff" style.fontFamily="monospace" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            text at 0,84 size 131x16 lineBreaks=[] text="The five expressive sizes" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view at 0,102 size 334.5x416
+              view #BTN-01-size-extra-small at 0,8 size 122x32.5 style.backgroundColor="#121212" style.borderRadius=16.2 style.clip=true
+                view at 0,0 size 122x32.5
+                  image at 12,6 size 20x20 vector=[355 characters, 071c74c56ba7]
+                  text at 36.5,6 size 73x20 lineBreaks=[] text="Extra small" style.color="#ffffff" style.fontWeight=600 style.letterSpacing=0.5 style.lineHeight=20
+              view #BTN-01-size-small at 0,60 size 97x40 style.backgroundColor="#121212" style.borderRadius=20 style.clip=true
+                view at 0,0 size 97x40
+                  image at 16,10 size 20x20 vector=[355 characters, 071c74c56ba7]
+                  text at 44,10 size 37x20 lineBreaks=[] text="Small" style.color="#ffffff" style.fontWeight=600 style.letterSpacing=0.5 style.lineHeight=20
+              view #BTN-01-size-medium at 0,112 size 140x56 style.backgroundColor="#121212" style.borderRadius=28 style.clip=true
+                view at 0,0 size 140x56
+                  image at 24,16 size 24x24 vector=[355 characters, 071c74c56ba7]
+                  text at 56,16 size 60x24 lineBreaks=[] text="Medium" style.color="#ffffff" style.fontSize=16 style.fontWeight=600 style.letterSpacing=0.2 style.lineHeight=24
+              view #BTN-01-size-large at 0,176 size 201.5x96 style.backgroundColor="#121212" style.borderRadius=48 style.clip=true
+                view at 0,0 size 201.5x96
+                  image at 48,32 size 32x32 vector=[355 characters, 071c74c56ba7]
+                  text at 92,32 size 61.5x32 lineBreaks=[] text="Large" style.color="#ffffff" style.fontSize=24 style.fontWeight=700 style.lineHeight=32
+              view #BTN-01-size-extra-large at 0,280 size 334.5x136 style.backgroundColor="#121212" style.borderRadius=68 style.clip=true
+                view at 0,0 size 334.5x136
+                  image at 64,48 size 40x40 vector=[355 characters, 071c74c56ba7]
+                  text at 120,48 size 150.5x40 lineBreaks=[] text="Extra large" style.color="#ffffff" style.fontSize=32 style.fontWeight=800 style.letterSpacing=-0.5 style.lineHeight=40
+            text at 0,526 size 363.5x32 lineBreaks=[64] text="Round and square. Hold one down: its corners change while it is pressed" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view at 0,560 size 246x48
+              view #BTN-01-round at 0,4 size 74x40 style.backgroundColor="#121212" style.borderRadius=20 style.clip=true
+                text at 16,10 size 42x20 lineBreaks=[] text="Round" style.color="#ffffff" style.fontWeight=600 style.letterSpacing=0.5 style.lineHeight=20
+              view #BTN-01-square at 82,4 size 78x40 style.backgroundColor="#121212" style.borderRadius=16 style.clip=true
+                text at 16,10 size 46x20 lineBreaks=[] text="Square" style.color="#ffffff" style.fontWeight=600 style.letterSpacing=0.5 style.lineHeight=20
+              view #BTN-01-square-outlined at 168,4 size 78x40 style.borderColor="#d6d0c7" style.borderRadius=16 style.borderWidth=1 style.clip=true
+                text at 16,10 size 46x20 lineBreaks=[] text="Square" style.color="#55504a" style.fontWeight=600 style.letterSpacing=0.5 style.lineHeight=20

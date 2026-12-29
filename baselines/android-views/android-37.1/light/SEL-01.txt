@@ -1,0 +1,86 @@
+root at 0,0 size 411.5x914.5
+  view at 0,0 size 411.5x914.5 style.backgroundColor="#faf7f2" style.clip=true
+    view #action_bar_root at 0,0 size 411.5x914.5
+      view at 0,0 size 411.5x914.5 style.backgroundColor="#faf7f2"
+        view #toolbar at 0,24 size 411.5x64
+          text at 60,17 size 72x29.5 lineBreaks=[] text="SEL-01" style.color="#1d1b20" style.fontSize=22.1 style.fontWeight=700 style.lineHeight=29.7
+          image at 16,20 size 24x24 fit="fill" src=[844 characters, 5f33a8465266]
+        view #content at 0,88 size 411.5x802.5
+          view #page at 0,0 size 411.5x802.5 scrollY=0
+            view #column at 0,0 size 411.5x791
+              view #sel_01 at 24,0 size 363.5x759
+                view at 0,16 size 363.5x45.5
+                  text #element_title at 69.5,0 size 293.5x45.5 lineBreaks=[28] text="MaterialCheckBox, CheckBox, AppCompatCheckBox" style.color="#1d1b20" style.fontSize=16 style.fontWeight=600 style.letterSpacing=0.15 style.lineHeight=24
+                  view #element_code at 0,12 size 57.5x21 style.backgroundColor="#121212" style.borderRadius=6.1
+                    text at 8,3 size 41.5x15 lineBreaks=[] text="SEL-01" style.color="#ffffff" style.fontFamily="monospace" style.fontSize=11 style.letterSpacing=0.5 style.lineHeight=14.9
+                text at 0,82 size 363.5x47 lineBreaks=[57,117] text="<CheckBox>, which the inflater makes a MaterialCheckBox. Checked and unchecked. A checkbox alone has no text, only a state" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+                view at 0,130.5 size 363.5x48
+                  checkbox #sel_01_first at 8,8 size 32x32 checked=true
+                    image at 0,0 size 32x32 fit="fill" src=[588 characters, c477e9cca502]
+                    image at 0,0 size 32x32 fit="fill" src=[504 characters, a451e30adb20]
+                  checkbox #sel_01_second at 56,8 size 32x32 checked=false
+                    image at 0,0 size 32x32 fit="fill" src=[708 characters, 2c1a1c990a8b]
+                text at 0,186.5 size 243.5x15 lineBreaks=[] text="Disabled: checked, unchecked, indeterminate" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=14.9
+                view at 0,203.5 size 363.5x48
+                  checkbox #sel_01_disabled_on at 8,8 size 32x32 checked=true disabled=true
+                    image at 0,0 size 32x32 fit="fill" src=[576 characters, c3d11b7d5051]
+                    image at 0,0 size 32x32 fit="fill" src=[712 characters, 74f20289ba6d]
+                  checkbox #sel_01_disabled_off at 56,8 size 32x32 checked=false disabled=true
+                    image at 0,0 size 32x32 fit="fill" src=[648 characters, fb93b356f91a]
+                  checkbox #sel_01_disabled_indeterminate at 104,8 size 32x32 checked=false disabled=true
+                    image at 0,0 size 32x32 fit="fill" src=[576 characters, c3d11b7d5051]
+                    image at 0,0 size 32x32 fit="fill" src=[300 characters, f2c68a936be3]
+                text at 0,259.5 size 363.5x31 lineBreaks=[68] text="A parent that follows two children (app:checkedState). Each has its text: the label is part of the control" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+                view #sel_01_parent at 0,292 size 363.5x48
+                  checkbox at 0,8 size 32x32 checked=false
+                    image at 0,0 size 32x32 fit="fill" src=[588 characters, c477e9cca502]
+                    image at 0,0 size 32x32 fit="fill" src=[292 characters, 1e59e56679c2]
+                  text at 32,14 size 331.5x19.5 lineBreaks=[] text="All order updates" style.color="#1d1b20" style.fontSize=14.1 style.letterSpacing=0.25 style.lineHeight=19.4
+                view #sel_01_by_mail at 32,340 size 331.5x48
+                  checkbox at 0,8 size 32x32 checked=true
+                    image at 0,0 size 32x32 fit="fill" src=[588 characters, c477e9cca502]
+                    image at 0,0 size 32x32 fit="fill" src=[504 characters, a451e30adb20]
+                  text at 32,14 size 299.5x19.5 lineBreaks=[] text="By email" style.color="#1d1b20" style.fontSize=14.1 style.letterSpacing=0.25 style.lineHeight=19.4
+                view #sel_01_texts at 32,388 size 331.5x48
+                  checkbox at 0,8 size 32x32 checked=false
+                    image at 0,0 size 32x32 fit="fill" src=[708 characters, 2c1a1c990a8b]
+                  text at 32,14 size 299.5x19.5 lineBreaks=[] text="By text message" style.color="#1d1b20" style.fontSize=14.1 style.letterSpacing=0.25 style.lineHeight=19.4
+                text at 0,444 size 345x15 lineBreaks=[] text="A bare checkbox beside a separate TextView. The row toggles it" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=14.9
+                view #sel_01_row at 0,461 size 363.5x48
+                  checkbox #sel_01_row_box at 8,8 size 32x32 checked=false
+                    image at 0,0 size 32x32 fit="fill" src=[708 characters, 2c1a1c990a8b]
+                  text #sel_01_row_text at 56,14 size 307.5x19.5 lineBreaks=[] text="Gift wrap this order" style.color="#1d1b20" style.fontSize=14.1 style.letterSpacing=0.25 style.lineHeight=19.4
+                text at 0,517 size 268x15 lineBreaks=[] text="With an error (app:errorShown), until it is checked" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=14.9
+                view #sel_01_error at 0,533.5 size 363.5x48
+                  checkbox at 0,8 size 32x32 checked=false
+                    image at 0,0 size 32x32 fit="fill" src=[692 characters, e1b8a6c778fb]
+                  text at 32,14 size 331.5x19.5 lineBreaks=[] text="I accept the terms" style.color="#1d1b20" style.fontSize=14.1 style.letterSpacing=0.25 style.lineHeight=19.4
+                text at 0,589.5 size 363.5x31 lineBreaks=[67] text="<android.widget.CheckBox>, the platform's class: off, on, disabled off, disabled on, and one with a text" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+                view at 0,622.5 size 363.5x32
+                  checkbox #sel_01_platform_off at 0,0 size 32x32 checked=false
+                    image at 0,0 size 32x32 fit="fill" src=[696 characters, ac3ff9cdd0b8]
+                  checkbox #sel_01_platform_on at 32,0 size 32x32 checked=true
+                    image at 0,0 size 32x32 fit="fill" src=[1444 characters, 4ad4d9f2f2f3]
+                  checkbox #sel_01_platform_disabled_off at 64,0 size 32x32 checked=false disabled=true
+                    image at 0,0 size 32x32 fit="fill" src=[656 characters, 9b568559dcea]
+                  checkbox #sel_01_platform_disabled_on at 96,0 size 32x32 checked=true disabled=true
+                    image at 0,0 size 32x32 fit="fill" src=[1264 characters, 0ba1224823b1]
+                  view #sel_01_platform_text at 136,0 size 86.5x32
+                    checkbox at 0,0 size 32x32 checked=false
+                      image at 0,0 size 32x32 fit="fill" src=[696 characters, ac3ff9cdd0b8]
+                    text at 32,6 size 54.5x19.5 lineBreaks=[] text="Platform" style.color="#1d1b20" style.fontSize=14.1 style.lineHeight=19.4
+                text at 0,662.5 size 363.5x31 lineBreaks=[56] text="<androidx.appcompat.widget.AppCompatCheckBox>: off, on, disabled off, disabled on, and one with a text" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+                view at 0,695 size 363.5x48
+                  view #sel_01_appcompat_text at 200,0 size 109x48
+                    checkbox at 0,8 size 32x32 checked=false
+                      image at 0,0 size 32x32 fit="fill" src=[684 characters, b1fbff33aa08]
+                    text at 32,14 size 77x19.5 lineBreaks=[] text="AppCompat" style.color="#1d1b20" style.fontSize=14.1 style.letterSpacing=0.25 style.lineHeight=19.4
+                  checkbox #sel_01_appcompat_off at 0,8 size 32x32 checked=false
+                    image at 0,0 size 32x32 fit="fill" src=[684 characters, b1fbff33aa08]
+                  checkbox #sel_01_appcompat_on at 48,8 size 32x32 checked=true
+                    image at 0,0 size 32x32 fit="fill" src=[1392 characters, 70b3d3680008]
+                  checkbox #sel_01_appcompat_disabled_off at 96,8 size 32x32 checked=false disabled=true
+                    image at 0,0 size 32x32 fit="fill" src=[656 characters, 06389430355f]
+                  checkbox #sel_01_appcompat_disabled_on at 144,8 size 32x32 checked=true disabled=true
+                    image at 0,0 size 32x32 fit="fill" src=[1292 characters, 604428a07fe1]
+            view at 0,791 size 411.5x11

@@ -1,0 +1,68 @@
+root at 0,0 size 411.5x914.5
+  view at 0,0 size 411.5x914.5 style.backgroundColor="#fafafa" style.clip=true
+    view at 0,0 size 411.5x914.5 style.backgroundColor="#faf7f2" style.clip=true
+      view at 0,0 size 411.5x914.5
+        view at 0,0 size 411.5x88
+          image at 0,0 size 411.5x88 vector=[110 characters, 0113c32ed76f]
+          view at 0,24 size 411.5x64 style.clip=true
+            view at 8.5,12 size 40x40 style.borderRadius=20 style.clip=true
+              image at 8,8 size 24x24 vector=[156 characters, a808d2687d71]
+            text at 56.5,18 size 73x28 lineBreaks=[] text="SRF-01" style.color="#121212" style.fontSize=22 style.fontWeight=700 style.lineHeight=28
+        view at 0,88 size 411.5x802.5 scrollY=0 style.clip=true
+          view #SRF-01 at 24,0 size 363.5x760
+            view at 0,16 size 128x24
+              text at 70,0 size 58x24 lineBreaks=[] text="Surface" style.color="#121212" style.fontSize=16 style.fontWeight=600 style.letterSpacing=0.2 style.lineHeight=24
+              view at 0,1 size 58x22 style.backgroundColor="#121212" style.borderRadius=6 style.clip=true
+                text at 8,3 size 42x16 lineBreaks=[] text="SRF-01" style.color="#ffffff" style.fontFamily="monospace" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            text at 0,60 size 247x16 lineBreaks=[] text="Colors. The text color follows the surface color" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view at 0,78 size 312.5x140
+              view at 0,0 size 96x64 style.backgroundColor="#faf7f2" style.borderColor="#d6d0c7" style.borderRadius=10 style.borderWidth=1 style.clip=true
+                text at 26.5,24 size 44x16 lineBreaks=[] text="surface" style.color="#121212" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+              view at 108,0 size 96x64 style.backgroundColor="#e4ded5" style.borderRadius=10 style.clip=true
+                text at 21,24 size 54.5x16 lineBreaks=[] text="container" style.color="#121212" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+              view at 216.5,0 size 96x64 style.backgroundColor="#121212" style.borderRadius=10 style.clip=true
+                text at 26,24 size 44x16 lineBreaks=[] text="primary" style.color="#ffffff" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+              view at 0,76 size 96x64 style.backgroundColor="#ff4b1f" style.borderRadius=10 style.clip=true
+                text at 27,24 size 42.5x16 lineBreaks=[] text="tertiary" style.color="#ffffff" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+              view at 108,76 size 96x64 style.backgroundColor="#f9dedc" style.borderRadius=10 style.clip=true
+                text at 34,24 size 28x16 lineBreaks=[] text="error" style.color="#410e0b" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            text at 0,226.5 size 153.5x16 lineBreaks=[] text="Tonal elevation: 0, 3 and 8 dp" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view at 0,244 size 312.5x64
+              view at 0,0 size 96x64 style.backgroundColor="#faf7f2" style.borderColor="#d6d0c7" style.borderRadius=10 style.borderWidth=1 style.clip=true
+                text at 36,24 size 25x16 lineBreaks=[] text="0 dp" style.color="#121212" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+              view at 108,0 size 96x64 style.backgroundColor="#e7e4e0" style.borderColor="#d6d0c7" style.borderRadius=10 style.borderWidth=1 style.clip=true
+                text at 36,24 size 25x16 lineBreaks=[] text="3 dp" style.color="#121212" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+              view at 216.5,0 size 96x64 style.backgroundColor="#dfdcd8" style.borderColor="#d6d0c7" style.borderRadius=10 style.borderWidth=1 style.clip=true
+                text at 36,24 size 25x16 lineBreaks=[] text="8 dp" style.color="#121212" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            text at 0,316 size 122x16 lineBreaks=[] text="Shadow: 0, 4 and 12 dp" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view at 0,334 size 312.5x72
+              view at 0,0 size 96x64 style.backgroundColor="#ffffff" style.borderRadius=10 style.clip=true
+                text at 36,24 size 25x16 lineBreaks=[] text="0 dp" style.color="#121212" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+              view at 108,0 size 96x64 style.backgroundColor="#ffffff" style.borderRadius=10 style.clip=true style.elevation=4
+                text at 36,24 size 25x16 lineBreaks=[] text="4 dp" style.color="#121212" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+              view at 216.5,0 size 96x64 style.backgroundColor="#ffffff" style.borderRadius=10 style.clip=true style.elevation=12
+                text at 32,24 size 32.5x16 lineBreaks=[] text="12 dp" style.color="#121212" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            text at 0,414 size 38.5x16 lineBreaks=[] text="Shapes" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view at 0,432 size 312.5x140
+              view at 0,0 size 96x64 style.backgroundColor="#e4ded5" style.borderRadius=10 style.clip=true
+                text at 32.5,24 size 31.5x16 lineBreaks=[] text="small" style.color="#121212" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+              view at 108,0 size 96x64 style.backgroundColor="#e4ded5" style.borderRadius=32 style.clip=true
+                text at 17,24 size 62.5x16 lineBreaks=[] text="extra large" style.color="#121212" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+              view at 216.5,0 size 96x64 style.backgroundColor="#e4ded5" style.borderRadius=32 style.clip=true
+                text at 32,24 size 32x16 lineBreaks=[] text="circle" style.color="#121212" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+              view at 0,76 size 96x64 style.backgroundColor="#e4ded5" style.clip=true
+                text at 18.5,24 size 58.5x16 lineBreaks=[] text="cut corner" style.color="#121212" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            text at 0,580 size 35.5x16 lineBreaks=[] text="Border" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view at 0,598 size 204x64
+              view at 0,0 size 96x64 style.backgroundColor="#faf7f2" style.borderColor="#8a847c" style.borderRadius=10 style.borderWidth=1 style.clip=true
+                text at 36,24 size 25x16 lineBreaks=[] text="1 dp" style.color="#121212" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+              view at 108,0 size 96x64 style.backgroundColor="#faf7f2" style.borderColor="#ff4b1f" style.borderRadius=24 style.borderWidth=4 style.clip=true
+                text at 36,24 size 25x16 lineBreaks=[] text="4 dp" style.color="#121212" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            text at 0,670 size 237x16 lineBreaks=[] text="Clickable, selectable and toggleable surfaces" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view at 0,688 size 317.5x56
+              view #SRF-01-clickable at 0,0 size 95.5x56 style.backgroundColor="#ece7df" style.borderRadius=16 style.clip=true
+                text at 20,16 size 55x24 lineBreaks=[] text="Taps: 0" style.color="#1e1c1a" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+              view #SRF-01-selectable at 108,0 size 136.5x56 style.backgroundColor="#e4ded5" style.borderRadius=16 style.clip=true
+                text at 20,16 size 96x24 lineBreaks=[] text="Not selected" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+              view #SRF-01-toggleable at 256.5,0 size 61.5x56 style.backgroundColor="#121212" style.borderRadius=16 style.clip=true
+                text at 20,16 size 21x24 lineBreaks=[] text="On" style.color="#ffffff" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24

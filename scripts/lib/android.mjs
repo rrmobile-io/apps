@@ -6,7 +6,14 @@ import { join } from "node:path";
 
 const APP_PORT = "tcp:4100";
 const TAG = "rrmobile-apps";
+/** Android's logs that say why an app ended. Android 7 takes no list of them in one option. */
+const LOGS = ["main", "system", "crash", "events"].flatMap((name) => ["-b", name]);
+/** How long an app may take until it has a process, in ms. GitHub's emulators are far slower than a laptop's. */
+const STARTS = 15_000;
 const sleep = (ms) => new Promise((done) => setTimeout(done, ms));
+
+/** Android closed the app because the emulator had no memory left, which is no fault of the app. */
+export const starved = (log, app) => log.includes(`lowmemorykiller: Kill '${app}' (`);
 
 /** Where the Android SDK may be, the most certain place first. */
 export const homes = () =>
@@ -127,13 +134,17 @@ export function android(serial, devices) {
 
     /** Opens a row in a new process, and gives back that process's number, or nothing. */
     async open(app, activity, row) {
-      shell("logcat -c");
+      const pids = () => shell(`pidof ${app} || true`).split(" ").filter(Boolean);
+      // The process that is ended here can still be listed for a moment, and is not the new one.
+      const old = pids();
+      shell(`logcat ${LOGS.join(" ")} -c`);
       // One command, so that a second try ends what the first one opened.
       shell(`am force-stop ${app}; am start -n ${app}/${activity} --es row ${row}`);
-      // Asked at once: Android may start a crashed app again. And more than once: Android 7 now and
-      // then lists a running app without its name.
-      for (let time = 0; time < 20; time++) {
-        const found = shell(`pidof ${app} || true`).split(" ")[0];
+      // Asked at once: Android may start a crashed app again. And more than once: the process comes
+      // after the command, and Android 7 now and then lists a running app without its name.
+      const started = Date.now();
+      while (Date.now() - started < STARTS) {
+        const found = pids().find((one) => !old.includes(one));
         if (found) return found;
         await sleep(50);
       }
@@ -158,6 +169,9 @@ export function android(serial, devices) {
       adb("logcat", "-d", "-v", "raw", "-s", `${TAG}:E`)
         .split("\n")
         .filter((line) => line.trim() && !line.startsWith("-----")),
+
+    /** What Android logged since the row was opened, of the app and of the system around it. */
+    log: () => adb("logcat", "-d", "-v", "threadtime", ...LOGS),
 
     /** The window in front when it is not the app's, such as a box that says another app has stopped. */
     covered(app) {

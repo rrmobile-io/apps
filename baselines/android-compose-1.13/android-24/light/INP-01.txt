@@ -1,0 +1,68 @@
+root at 0,0 size 392.5x829
+  view at 0,0 size 392.5x829 style.backgroundColor="#fafafa" style.clip=true
+    view at 0,0 size 392.5x829 style.backgroundColor="#faf7f2" style.clip=true
+      view at 0,0 size 392.5x829
+        view at 0,0 size 392.5x88
+          image at 0,0 size 392.5x88 vector=[110 characters, 62535a54cb92]
+          view at 0,24 size 392.5x64 style.clip=true
+            view at 8,12 size 40x40 style.borderRadius=20 style.clip=true
+              image at 8,8 size 24x24 vector=[156 characters, a808d2687d71]
+            text at 56,18 size 69x28 lineBreaks=[] text="INP-01" style.color="#121212" style.fontSize=22 style.fontWeight=700 style.lineHeight=28
+        view at 0,88 size 392.5x361.5 scrollY=0 style.clip=true
+          view #INP-01 at 24,0 size 344.5x683.5
+            view at 0,16 size 140x24
+              text at 70,0 size 70x24 lineBreaks=[] text="TextField" style.color="#121212" style.fontSize=16 style.fontWeight=600 style.letterSpacing=0.2 style.lineHeight=24
+              view at 0,1 size 58x22 style.backgroundColor="#121212" style.borderRadius=6 style.clip=true
+                text at 8,3 size 42x16 lineBreaks=[] text="INP-01" style.color="#ffffff" style.fontFamily="monospace" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            text at 0,60 size 115.5x16 lineBreaks=[] text="Label and placeholder" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view #INP-01-label at 0,78 size 344.5x56
+              view at 0,0 size 344.5x56
+                image at 0,0 size 344.5x56 vector=[296 characters, e7ff97b8ed5b]
+                text at 16,8 size 55.5x16 lineBreaks=[] text="Full name" style.color="#121212" style.fontSize=12 style.letterSpacing=0.4 style.lineHeight=16
+                input at 16,24 size 312.5x24 inputType="text" masked=true value="" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+                text at 16,24 size 93.5x24 lineBreaks=[] text="Robin Ashby" style.color="#55504a" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+            text at 0,142 size 130x16 lineBreaks=[] text="Leading and trailing icon" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view #INP-01-icons at 0,160.5 size 344.5x56
+              view at 0,0 size 344.5x56
+                image at 0,0 size 344.5x56 vector=[296 characters, e7ff97b8ed5b]
+                text at 52,8 size 82x16 lineBreaks=[] text="Find a product" style.color="#55504a" style.fontSize=12 style.letterSpacing=0.4 style.lineHeight=16
+                view at 300.5,8 size 40x40 style.borderRadius=20 style.clip=true
+                  image at 8,8 size 24x24 vector=[195 characters, 15980c71ff18]
+                image at 12,16 size 24x24 vector=[342 characters, b03304c53ae3]
+                input at 52,24 size 240.5x24 inputType="text" masked=true value="*****" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+            text at 0,224.5 size 87.5x16 lineBreaks=[] text="Prefix and suffix" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view #INP-01-prefix at 0,242.5 size 344.5x56
+              view at 0,0 size 344.5x56
+                image at 0,0 size 344.5x56 vector=[296 characters, e7ff97b8ed5b]
+                text at 16,8 size 95.5x16 lineBreaks=[] text="Gift card amount" style.color="#55504a" style.fontSize=12 style.letterSpacing=0.4 style.lineHeight=16
+                text at 16,24 size 10x24 lineBreaks=[] text="$" style.color="#55504a" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+                input at 28,24 size 274.5x24 inputType="number" masked=true value="**" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+                text at 304.5,24 size 24x24 lineBreaks=[] text=".00" style.color="#55504a" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+            text at 0,306.5 size 81.5x16 lineBreaks=[] text="Supporting text" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view #INP-01-supporting at 0,324.5 size 344.5x76
+              view at 0,0 size 344.5x76
+                image at 0,0 size 344.5x56 vector=[296 characters, e7ff97b8ed5b]
+                text at 16,16 size 42x24 lineBreaks=[] text="Email" style.color="#55504a" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+                input at 16,32 size 312.5x24 inputType="email" masked=true value="" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+                text at 16,60 size 148.5x16 lineBreaks=[] text="Used for your receipt only." style.color="#55504a" style.fontSize=12 style.letterSpacing=0.4 style.lineHeight=16
+            text at 0,408.5 size 26.5x16 lineBreaks=[] text="Error" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view #INP-01-error at 0,427 size 344.5x76
+              view at 0,0 size 344.5x76
+                image at 0,0 size 344.5x56 vector=[296 characters, e7ff97b8ed5b]
+                text at 16,8 size 63.5x16 lineBreaks=[] text="Order code" style.color="#b3261e" style.fontSize=12 style.letterSpacing=0.4 style.lineHeight=16
+                image at 308.5,16 size 24x24 vector=[198 characters, 8159c6a9cc89]
+                input at 16,24 size 276.5x24 inputType="text" masked=true value="****" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+                text at 16,60 size 121x16 lineBreaks=[] text="Enter all 6 characters" style.color="#b3261e" style.fontSize=12 style.letterSpacing=0.4 style.lineHeight=16
+            text at 0,511 size 46x16 lineBreaks=[] text="Disabled" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view #INP-01-disabled at 0,529 size 344.5x56
+              view at 0,0 size 344.5x56
+                image at 0,0 size 344.5x56 vector=[296 characters, e7ff97b8ed5b]
+                text at 16,8 size 46x16 lineBreaks=[] masked=true text="********" style.color="#12121261" style.fontSize=12 style.letterSpacing=0.4 style.lineHeight=16
+                input at 16,24 size 312.5x24 disabled=true inputType="text" masked=true value="*****************" style.color="#12121261" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+            text at 0,593 size 52.5x16 lineBreaks=[] text="Read-only" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view #INP-01-readonly at 0,611.5 size 344.5x56
+              view at 0,0 size 344.5x56
+                image at 0,0 size 344.5x56 vector=[296 characters, e7ff97b8ed5b]
+                text at 16,8 size 78.5x16 lineBreaks=[] text="Order number" style.color="#55504a" style.fontSize=12 style.letterSpacing=0.4 style.lineHeight=16
+                input at 16,24 size 312.5x24 inputType="text" masked=true value="********" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+    view at 0,781 size 392.5x48 style.backgroundColor="#1b1b1b80"

@@ -1,0 +1,65 @@
+root at 0,0 size 411.5x914.5
+  view at 0,0 size 411.5x914.5 style.backgroundColor="#fafafa" style.clip=true
+    view at 0,0 size 411.5x914.5 style.backgroundColor="#faf7f2" style.clip=true
+      view at 0,0 size 411.5x914.5
+        view at 0,0 size 411.5x88
+          image at 0,0 size 411.5x88 vector=[110 characters, 0113c32ed76f]
+          view at 0,24 size 411.5x64 style.clip=true
+            view at 8.5,12 size 40x40 style.borderRadius=20 style.clip=true
+              image at 8,8 size 24x24 vector=[156 characters, a808d2687d71]
+            text at 56.5,18 size 75x28 lineBreaks=[] text="SCR-01" style.color="#121212" style.fontSize=22 style.fontWeight=700 style.lineHeight=28
+        view #SCR-01-list at 0,88 size 411.5x802.5 style.clip=true
+          view at 16,8 size 379.5x36 style.backgroundColor="#eae5dd" style.borderRadius=10
+            text #SCR-01-header-1 at 12,8 size 355x20 lineBreaks=[] text="Rows 1 to 50" style.color="#121212" style.fontWeight=600 style.letterSpacing=0.5 style.lineHeight=20
+          view #SCR-01-row-1 at 16,48.5 size 379.5x72 style.backgroundColor="#faf7f2" style.clip=true
+            view at 0,0 size 379.5x72
+              text at 72,14 size 47x24 lineBreaks=[] text="Row 1" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+              view at 16,16 size 40x40 style.backgroundColor="#ffe1d6" style.borderRadius=10
+                text at 16.5,12 size 7x16 lineBreaks=[] text="1" style.color="#3a0f00" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              text at 72,38 size 279.5x20 lineBreaks=[] text="A row with a leading block and a second line" style.color="#55504a" style.letterSpacing=0.2 style.lineHeight=20
+          view #SCR-01-row-2 at 16,124.5 size 379.5x72 style.backgroundColor="#faf7f2" style.clip=true
+            view at 0,0 size 379.5x72
+              image at 16,8 size 56x56 fit="cover" style.borderRadius=10 style.clip=true
+              text at 88,14 size 47x24 lineBreaks=[] text="Row 2" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+              text at 88,38 size 125.5x20 lineBreaks=[] text="A row with a picture" style.color="#55504a" style.letterSpacing=0.2 style.lineHeight=20
+          view #SCR-01-row-3 at 16,201 size 379.5x56.5 style.backgroundColor="#faf7f2" style.borderColor="#d6d0c7" style.borderRadius=16 style.borderWidth=1 style.clip=true
+            view at 0,0 size 379.5x56.5
+              view at 313,8.5 size 58.5x40 style.borderRadius=20 style.clip=true
+                text at 12,10 size 34x20 lineBreaks=[] text="Open" style.color="#121212" style.fontWeight=600 style.letterSpacing=0.5 style.lineHeight=20
+              text at 16,16.5 size 297x24 lineBreaks=[] text="Row 3: a card" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+          view #SCR-01-row-4 at 16,261.5 size 379.5x64 style.backgroundColor="#faf7f2" style.clip=true
+            view at 0,0 size 379.5x64
+              switch at 311,16 size 52x32 checked=false style.backgroundColor="#e4ded5" style.borderColor="#8a847c" style.borderRadius=16 style.borderWidth=2
+                view at 8,8 size 16x16 style.backgroundColor="#8a847c" style.borderRadius=8
+              text at 16,20 size 119x24 lineBreaks=[] text="Row 4: a switch" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+          view #SCR-01-row-5 at 16,329.5 size 379.5x56 style.backgroundColor="#faf7f2" style.clip=true
+            text at 16,16 size 47x24 lineBreaks=[] text="Row 5" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+          view #SCR-01-row-6 at 16,389.5 size 379.5x72 style.backgroundColor="#faf7f2" style.clip=true
+            view at 0,0 size 379.5x72
+              text at 72,14 size 47x24 lineBreaks=[] text="Row 6" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+              view at 16,16 size 40x40 style.backgroundColor="#5e5a55" style.borderRadius=10
+                text at 16.5,12 size 7x16 lineBreaks=[] text="6" style.color="#ffffff" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              text at 72,38 size 279.5x20 lineBreaks=[] text="A row with a leading block and a second line" style.color="#55504a" style.letterSpacing=0.2 style.lineHeight=20
+          view #SCR-01-row-7 at 16,466 size 379.5x72 style.backgroundColor="#faf7f2" style.clip=true
+            view at 0,0 size 379.5x72
+              image at 16,8 size 56x56 fit="cover" style.borderRadius=10 style.clip=true
+              text at 88,14 size 47x24 lineBreaks=[] text="Row 7" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+              text at 88,38 size 125.5x20 lineBreaks=[] text="A row with a picture" style.color="#55504a" style.letterSpacing=0.2 style.lineHeight=20
+          view #SCR-01-row-8 at 16,542 size 379.5x56.5 style.backgroundColor="#faf7f2" style.borderColor="#d6d0c7" style.borderRadius=16 style.borderWidth=1 style.clip=true
+            view at 0,0 size 379.5x56.5
+              view at 313,8.5 size 58.5x40 style.borderRadius=20 style.clip=true
+                text at 12,10 size 34x20 lineBreaks=[] text="Open" style.color="#121212" style.fontWeight=600 style.letterSpacing=0.5 style.lineHeight=20
+              text at 16,16.5 size 297x24 lineBreaks=[] text="Row 8: a card" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+          view #SCR-01-row-9 at 16,602.5 size 379.5x64 style.backgroundColor="#faf7f2" style.clip=true
+            view at 0,0 size 379.5x64
+              switch at 311,16 size 52x32 checked=false style.backgroundColor="#e4ded5" style.borderColor="#8a847c" style.borderRadius=16 style.borderWidth=2
+                view at 8,8 size 16x16 style.backgroundColor="#8a847c" style.borderRadius=8
+              text at 16,20 size 119x24 lineBreaks=[] text="Row 9: a switch" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+          view #SCR-01-row-10 at 16,671 size 379.5x56 style.backgroundColor="#faf7f2" style.clip=true
+            text at 16,16 size 56.5x24 lineBreaks=[] text="Row 10" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+          view #SCR-01-row-11 at 16,731 size 379.5x72 style.backgroundColor="#faf7f2" style.clip=true
+            view at 0,0 size 379.5x72
+              text at 72,14 size 56.5x24 lineBreaks=[] text="Row 11" style.color="#121212" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24
+              view at 16,16 size 40x40 style.backgroundColor="#2b2927" style.borderRadius=10
+                text at 12.5,12 size 15x16 lineBreaks=[] text="11" style.color="#f3efe9" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              text at 72,38 size 279.5x20 lineBreaks=[] text="A row with a leading block and a second line" style.color="#55504a" style.letterSpacing=0.2 style.lineHeight=20

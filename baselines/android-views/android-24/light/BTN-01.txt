@@ -1,0 +1,141 @@
+root at 0,0 size 392.5x829
+  view at 0,0 size 392.5x829 style.backgroundColor="#faf7f2" style.clip=true
+    view #action_bar_root at 0,0 size 392.5x829
+      view at 0,0 size 392.5x829 style.backgroundColor="#faf7f2"
+        view #toolbar at 0,24 size 392.5x64
+          text at 60,17 size 77.5x30 lineBreaks=[] text="BTN-01" style.color="#1d1b20" style.fontSize=22.2 style.fontWeight=700 style.lineHeight=29.8
+          image at 16,20 size 24x24 fit="fill" src=[676 characters, f0f8b235e034]
+        view #content at 0,88 size 392.5x693
+          view #page at 0,0 size 392.5x693 scrollY=0
+            view #column at 0,0 size 392.5x1475
+              view #btn_01 at 24,0 size 344.5x1443
+                view at 0,16 size 344.5x45.5
+                  text #element_title at 69.5,0 size 275.5x45.5 lineBreaks=[24] text="MaterialButton, Button, AppCompatButton" style.color="#1d1b20" style.fontSize=16 style.letterSpacing=0.15 style.lineHeight=24
+                  view #element_code at 0,12.5 size 57.5x20.5 style.backgroundColor="#121212" style.borderRadius=6.2
+                    text at 8,3 size 41.5x15 lineBreaks=[] text="BTN-01" style.color="#ffffff" style.fontFamily="monospace" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                text at 0,81.5 size 344.5x47 lineBreaks=[56,120] text="Enabled. <Button> becomes a MaterialButton. The styles: Widget.Material3.Button, .Button.ElevatedButton, .Button.TonalButton, .Button.OutlinedButton, .Button.TextButton" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=16
+                view at 0,130.5 size 344.5x100
+                  view #btn_01_filled at 0,0 size 88x48
+                    view at 0,4 size 88x40 style.backgroundColor="#121212" style.borderRadius=20
+                    text at 24,14 size 40x19.5 lineBreaks=[] text="Filled" style.color="#ffffff" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                  view #btn_01_elevated at 96,0 size 105x48
+                    view at 0,4 size 105x40 style.backgroundColor="#f5f1eb" style.borderRadius=20 style.elevation=1
+                    text at 24,14 size 57x19.5 lineBreaks=[] text="Elevated" style.color="#121212" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                  view #btn_01_tonal at 209,0 size 88x48
+                    view at 0,4 size 88x40 style.backgroundColor="#ece7df" style.borderRadius=20
+                    text at 24,14 size 40x19.5 lineBreaks=[] text="Tonal" style.color="#1e1c1a" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                  view #btn_01_outlined at 0,52 size 104.5x48
+                    view at 0,4 size 104.5x40 style.borderColor="#8a847c" style.borderRadius=20 style.borderWidth=1.1
+                    text at 24,14 size 56.5x19.5 lineBreaks=[] text="Outlined" style.color="#121212" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                  text #btn_01_text at 124.5,66 size 64x19.5 lineBreaks=[] text="Text" style.color="#121212" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                text at 0,238.5 size 46x15 lineBreaks=[] text="Disabled" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                view at 0,255.5 size 344.5x100
+                  view #btn_01_filled_disabled at 0,0 size 88x48 disabled=true
+                    view at 0,4 size 88x40 style.backgroundColor="#1212121f" style.borderRadius=20
+                    text at 24,14 size 40x19.5 lineBreaks=[] text="Filled" style.color="#12121261" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                  view #btn_01_elevated_disabled at 96,0 size 105x48 disabled=true
+                    view at 0,4 size 105x40 style.backgroundColor="#1212121f" style.borderRadius=20
+                    text at 24,14 size 57x19.5 lineBreaks=[] text="Elevated" style.color="#12121261" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                  view #btn_01_tonal_disabled at 209,0 size 88x48 disabled=true
+                    view at 0,4 size 88x40 style.backgroundColor="#1212121f" style.borderRadius=20
+                    text at 24,14 size 40x19.5 lineBreaks=[] text="Tonal" style.color="#12121261" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                  view #btn_01_outlined_disabled at 0,52 size 104.5x48 disabled=true
+                    view at 0,4 size 104.5x40 style.borderColor="#1212121f" style.borderRadius=20 style.borderWidth=1.1
+                    text at 24,14 size 56.5x19.5 lineBreaks=[] text="Outlined" style.color="#12121261" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                  text #btn_01_text_disabled at 124.5,66 size 64x19.5 disabled=true lineBreaks=[] text="Text" style.color="#12121261" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                text at 0,363.5 size 186.5x15 lineBreaks=[] text="With an icon: the .Icon style of each" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                view at 0,380.5 size 344.5x100
+                  view #btn_01_filled_icon at 0,0 size 102.5x48
+                    view at 0,4 size 102.5x40 style.backgroundColor="#121212" style.borderRadius=20
+                    text at 42,14 size 36.5x19.5 lineBreaks=[] text="Filled" style.color="#ffffff" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                    image at 16,15 size 18x18 fit="fill" src=[284 characters, 2729ba1d43c5]
+                  view #btn_01_elevated_icon at 110.5,0 size 123.5x48
+                    view at 0,4 size 123.5x40 style.backgroundColor="#f5f1eb" style.borderRadius=20 style.elevation=1
+                    text at 42,14 size 57x19.5 lineBreaks=[] text="Elevated" style.color="#121212" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                    image at 16,15 size 18x18 fit="fill" src=[312 characters, 03a221b818ab]
+                  view #btn_01_tonal_icon at 242,0 size 103x48
+                    view at 0,4 size 103x40 style.backgroundColor="#ece7df" style.borderRadius=20
+                    text at 42,14 size 36.5x19.5 lineBreaks=[] text="Tonal" style.color="#1e1c1a" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                    image at 16,15 size 18x18 fit="fill" src=[328 characters, 64520b133186]
+                  view #btn_01_outlined_icon at 0,52 size 118.5x48
+                    view at 0,4 size 118.5x40 style.borderColor="#8a847c" style.borderRadius=20 style.borderWidth=1.1
+                    text at 38,14 size 56.5x19.5 lineBreaks=[] text="Outlined" style.color="#121212" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                    image at 16,15 size 18x18 fit="fill" src=[312 characters, 03a221b818ab]
+                  view #btn_01_text_icon at 126.5,52 size 88x48
+                    text at 34,14 size 38x19.5 lineBreaks=[] text="Text" style.color="#121212" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                    image at 12,15 size 18x18 fit="fill" src=[312 characters, 03a221b818ab]
+                text at 0,488.5 size 211.5x15 lineBreaks=[] text="With the icon at the end: iconGravity end" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                view at 0,506 size 344.5x100
+                  view #btn_01_filled_icon_end at 0,0 size 102.5x48
+                    view at 0,4 size 102.5x40 style.backgroundColor="#121212" style.borderRadius=20
+                    text at 16,14 size 36.5x19.5 lineBreaks=[] text="Filled" style.color="#ffffff" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                    image at 60.5,15 size 18x18 fit="fill" src=[392 characters, 6269f560500d]
+                  view #btn_01_elevated_icon_end at 110.5,0 size 123.5x48
+                    view at 0,4 size 123.5x40 style.backgroundColor="#f5f1eb" style.borderRadius=20 style.elevation=1
+                    text at 16,14 size 57x19.5 lineBreaks=[] text="Elevated" style.color="#121212" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                    image at 81,15 size 18x18 fit="fill" src=[412 characters, 32b4f5187000]
+                  view #btn_01_tonal_icon_end at 242,0 size 103x48
+                    view at 0,4 size 103x40 style.backgroundColor="#ece7df" style.borderRadius=20
+                    text at 16,14 size 36.5x19.5 lineBreaks=[] text="Tonal" style.color="#1e1c1a" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                    image at 60.5,15 size 18x18 fit="fill" src=[428 characters, 2201a0e91c79]
+                  view #btn_01_outlined_icon_end at 0,52 size 118.5x48
+                    view at 0,4 size 118.5x40 style.borderColor="#8a847c" style.borderRadius=20 style.borderWidth=1.1
+                    text at 16,14 size 56.5x19.5 lineBreaks=[] text="Outlined" style.color="#121212" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                    image at 76.5,15 size 18x18 fit="fill" src=[412 characters, 32b4f5187000]
+                  view #btn_01_text_icon_end at 126.5,52 size 88x48
+                    text at 12,14 size 38x19.5 lineBreaks=[] text="Text" style.color="#121212" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                    image at 54,15 size 18x18 fit="fill" src=[412 characters, 32b4f5187000]
+                text #btn_01_taps at 0,614 size 41x16 lineBreaks=[] text="Taps: 0" style.color="#55504a" style.fontSize=12 style.letterSpacing=0.4 style.lineHeight=16
+                text at 0,638 size 344.5x47 lineBreaks=[61,94] text="The five expressive sizes: Widget.Material3Expressive.Button with a materialSizeOverlay, from SizeOverlay.Material3Expressive.Button.Xsmall to .Xlarge" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=16
+                view at 0,687 size 344.5x456.5
+                  view #btn_01_size_extra_small at 0,0 size 127x48.5
+                    view at 0,8 size 127x32.5 style.backgroundColor="#121212" style.borderRadius=16.2
+                    image at 12,14 size 20x20 fit="fill" src=[1024 characters, 1dda61917bb1]
+                    text at 40,14.5 size 75x19.5 lineBreaks=[] text="Extra small" style.color="#ffffff" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                  view #btn_01_size_small at 0,56.5 size 98x48.5
+                    view at 0,4 size 98x40.5 style.backgroundColor="#121212" style.borderRadius=20.2
+                    image at 16,14 size 20x20 fit="fill" src=[1024 characters, 1dda61917bb1]
+                    text at 44,14.5 size 38x19.5 lineBreaks=[] text="Small" style.color="#ffffff" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                  view #btn_01_size_medium at 0,112.5 size 138.5x56 style.backgroundColor="#121212" style.borderRadius=28
+                    image at 24,16 size 24x24 fit="fill" src=[1060 characters, 7af261e3eefb]
+                    text at 56,17 size 58.5x21.5 lineBreaks=[] text="Medium" style.color="#ffffff" style.fontSize=16 style.letterSpacing=0.15 style.lineHeight=21.5 style.textAlign="center"
+                  view #btn_01_size_large at 0,176.5 size 201.5x96 style.backgroundColor="#121212" style.borderRadius=48
+                    image at 48,32 size 32x32 fit="fill" src=[1400 characters, 534f7587e74c]
+                    text at 92,32 size 61.5x32 lineBreaks=[] text="Large" style.color="#ffffff" style.fontSize=24 style.fontWeight=700 style.lineHeight=32 style.textAlign="center"
+                  view #btn_01_size_extra_large at 0,280.5 size 320x176 style.backgroundColor="#121212" style.borderRadius=88
+                    text at 120,48 size 136x80 lineBreaks=[6] text="Extra large" style.color="#ffffff" style.fontSize=32 style.letterSpacing=-0.51 style.lineHeight=37.5 style.textAlign="center"
+                    image at 64,68 size 40x40
+                text at 0,1151.5 size 344.5x31 lineBreaks=[64] text="Round and square. Hold one down: its corners change while it is pressed" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=16
+                view at 0,1184.5 size 344.5x48
+                  view #btn_01_round at 0,0 size 88x48
+                    view at 0,4 size 88x40 style.backgroundColor="#121212" style.borderRadius=20
+                    text at 16,14 size 56x19.5 lineBreaks=[] text="Round" style.color="#ffffff" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                  view #btn_01_square at 96,0 size 88x48
+                    view at 0,4 size 88x40 style.backgroundColor="#121212" style.borderRadius=16
+                    text at 16,14 size 56x19.5 lineBreaks=[] text="Square" style.color="#ffffff" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                  view #btn_01_square_outlined at 192,0 size 88x48
+                    view at 0,4 size 88x40 style.borderColor="#d6d0c7" style.borderRadius=16 style.borderWidth=1.1
+                    text at 16,14 size 56x19.5 lineBreaks=[] text="Square" style.color="#55504a" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                text at 0,1240.5 size 344.5x63 lineBreaks=[38,82,140] text="The three classes. <Button> becomes a MaterialButton; <android.widget.Button> and <androidx.appcompat.widget.AppCompatButton>, written with their full names, stay what they are" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=16
+                view at 0,1306 size 344.5x48
+                  view #btn_01_material at 0,0 size 103.5x48
+                    view at 0,4 size 103.5x40 style.backgroundColor="#121212" style.borderRadius=20
+                    text at 24,14 size 55.5x19.5 lineBreaks=[] text="Material" style.color="#ffffff" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                  view #btn_01_platform at 111.5,0 size 96.5x48
+                    view at 4,6 size 88.5x36.5 style.backgroundColor="#d6d7d7" style.borderRadius=2.2 style.elevation=2
+                    text at 12,14 size 72.5x19.5 lineBreaks=[] text="PLATFORM" style.color="#1d1b20" style.fontSize=14.2 style.lineHeight=19.3 style.textAlign="center"
+                  view #btn_01_appcompat at 216,0 size 108.5x48
+                    view at 4,6 size 100.5x36.5 style.backgroundColor="#d6d7d7" style.borderRadius=2.2 style.elevation=2
+                    text at 12,14 size 84.5x19.5 lineBreaks=[] text="APPCOMPAT" style.color="#1d1b20" style.fontSize=14.2 style.lineHeight=19.3 style.textAlign="center"
+                text at 0,1362 size 143.5x15 lineBreaks=[] text="The three classes, disabled" style.color="#55504a" style.fontSize=10.9 style.letterSpacing=0.5 style.lineHeight=14.9
+                view at 0,1379 size 344.5x48
+                  view #btn_01_material_disabled at 0,0 size 103.5x48 disabled=true
+                    view at 0,4 size 103.5x40 style.backgroundColor="#1212121f" style.borderRadius=20
+                    text at 24,14 size 55.5x19.5 lineBreaks=[] text="Material" style.color="#12121261" style.fontSize=14.2 style.letterSpacing=0.51 style.lineHeight=19.3 style.textAlign="center"
+                  view #btn_01_platform_disabled at 111.5,0 size 96.5x48 disabled=true
+                    view at 4,6 size 88.5x36.5 style.backgroundColor="#d6d7d7" style.borderRadius=2.2
+                    text at 12,14 size 72.5x19.5 lineBreaks=[] text="PLATFORM" style.color="#1d1b2061" style.fontSize=14.2 style.lineHeight=19.3 style.textAlign="center"
+                  view #btn_01_appcompat_disabled at 216,0 size 108.5x48 disabled=true
+                    view at 4,6 size 100.5x36.5 style.backgroundColor="#d6d7d7" style.borderRadius=2.2
+                    text at 12,14 size 84.5x19.5 lineBreaks=[] text="APPCOMPAT" style.color="#1d1b2061" style.fontSize=14.2 style.lineHeight=19.3 style.textAlign="center"
+    view at 0,781 size 392.5x48 style.backgroundColor="#1b1b1b80"

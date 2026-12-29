@@ -1,0 +1,48 @@
+root at 0,0 size 411.5x914.5
+  view at 0,0 size 411.5x914.5 style.backgroundColor="#fafafa" style.clip=true
+    view at 0,0 size 411.5x914.5 style.backgroundColor="#faf7f2" style.clip=true
+      view at 0,0 size 411.5x914.5
+        view at 0,0 size 411.5x88
+          image at 0,0 size 411.5x88 vector=[110 characters, 0113c32ed76f]
+          view at 0,24 size 411.5x64 style.clip=true
+            view at 8.5,12 size 40x40 style.borderRadius=20 style.clip=true
+              image at 8,8 size 24x24 vector=[156 characters, a808d2687d71]
+            text at 56.5,18 size 71x28 lineBreaks=[] text="LAY-01" style.color="#121212" style.fontSize=22 style.fontWeight=700 style.lineHeight=28
+        view at 0,88 size 411.5x802.5 scrollY=0 style.clip=true
+          view #LAY-01 at 24,0 size 363.5x490.5
+            view at 0,16 size 98.5x24
+              text at 70,0 size 28x24 lineBreaks=[] text="Box" style.color="#121212" style.fontSize=16 style.fontWeight=600 style.letterSpacing=0.2 style.lineHeight=24
+              view at 0,1 size 58x22 style.backgroundColor="#121212" style.borderRadius=6 style.clip=true
+                text at 8,3 size 42x16 lineBreaks=[] text="LAY-01" style.color="#ffffff" style.fontFamily="monospace" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            text at 0,60 size 222x16 lineBreaks=[] text="Nine children, each with its own alignment" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view #LAY-01-alignments at 0,78 size 363.5x152 style.borderColor="#d6d0c7" style.borderRadius=10 style.borderWidth=1
+              view at 8,8 size 65.5x24.5 style.backgroundColor="#e7e2da" style.borderRadius=10
+                text at 8,4 size 49.5x16 lineBreaks=[] text="TopStart" style.color="#121212" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 144,8 size 75.5x24.5 style.backgroundColor="#ffe1d6" style.borderRadius=10
+                text at 8,4 size 59.5x16 lineBreaks=[] text="TopCenter" style.color="#3a0f00" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 297,8 size 58.5x24.5 style.backgroundColor="#5e5a55" style.borderRadius=10
+                text at 8,4 size 42.5x16 lineBreaks=[] text="TopEnd" style.color="#ffffff" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 8,64 size 82.5x24.5 style.backgroundColor="#2b2927" style.borderRadius=10
+                text at 8,4 size 66.5x16 lineBreaks=[] text="CenterStart" style.color="#f3efe9" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 154.5,64 size 54x24.5 style.backgroundColor="#e7e2da" style.borderRadius=10
+                text at 8,4 size 38x16 lineBreaks=[] text="Center" style.color="#121212" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 280,64 size 75.5x24.5 style.backgroundColor="#ffe1d6" style.borderRadius=10
+                text at 8,4 size 59.5x16 lineBreaks=[] text="CenterEnd" style.color="#3a0f00" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 8,119.5 size 86.5x24.5 style.backgroundColor="#5e5a55" style.borderRadius=10
+                text at 8,4 size 70.5x16 lineBreaks=[] text="BottomStart" style.color="#ffffff" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 133.5,119.5 size 96x24.5 style.backgroundColor="#2b2927" style.borderRadius=10
+                text at 8,4 size 80x16 lineBreaks=[] text="BottomCenter" style.color="#f3efe9" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 276,119.5 size 79x24.5 style.backgroundColor="#e7e2da" style.borderRadius=10
+                text at 8,4 size 63x16 lineBreaks=[] text="BottomEnd" style.color="#121212" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+            text at 0,238 size 240.5x16 lineBreaks=[] text="Children overlap. The last one is drawn on top" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view #LAY-01-overlap at 0,256 size 160x144
+              view at 0,0 size 88x88 style.backgroundColor="#e7e2da" style.borderRadius=10
+                text at 40.5,36 size 7x16 lineBreaks=[] text="1" style.color="#121212" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 36,28 size 88x88 style.backgroundColor="#ffe1d6" style.borderRadius=10
+                text at 40.5,36 size 7x16 lineBreaks=[] text="2" style.color="#3a0f00" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 72,56 size 88x88 style.backgroundColor="#2b2927" style.borderRadius=10
+                text at 40.5,36 size 7x16 lineBreaks=[] text="3" style.color="#f3efe9" style.fontSize=12 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+            text at 0,408 size 322.5x16 lineBreaks=[] text="matchParentSize. The background takes its size from the text" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view #LAY-01-match at 0,426 size 248.5x48.5
+              view at 0,0 size 248.5x48.5 style.backgroundColor="#ffe1d6" style.borderRadius=10
+              text at 16,12 size 216.5x24 lineBreaks=[] text="The box is as big as this text" style.color="#3a0f00" style.fontSize=16 style.letterSpacing=0.5 style.lineHeight=24

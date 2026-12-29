@@ -15,6 +15,10 @@ import { fail, list, root } from "./lib/results.mjs";
 
 /** How long an emulator may take to start, in ms. A machine of GitHub is slower than a laptop. */
 const LATEST = 8 * 60_000;
+/** How long the screen must stay as it is before an app is opened on it, in ms. */
+const STEADY = 10_000;
+/** How long the emulator may take to answer one question, in ms. One that hangs never answers. */
+const ANSWER = 30_000;
 const sleep = (ms) => new Promise((done) => setTimeout(done, ms));
 
 const { values, positionals } = parseArgs({
@@ -33,7 +37,12 @@ const serial = `emulator-${port}`;
 const home = homes().find(existsSync);
 if (!home) fail("There is no Android SDK. Say where it is in ANDROID_HOME");
 const adb = (...rest) =>
-  execFileSync(adbPath(), rest, { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim();
+  execFileSync(adbPath(), rest, {
+    encoding: "utf8",
+    stdio: ["ignore", "pipe", "ignore"],
+    timeout: ANSWER,
+    killSignal: "SIGKILL",
+  }).trim();
 if (adb("devices").includes(`${serial}\t`)) fail(`${serial} is running already`);
 
 const abi = process.arch === "arm64" ? "arm64-v8a" : "x86_64";
@@ -85,7 +94,9 @@ writeFileSync(
     "hw.lcd.height": height,
     "hw.lcd.width": width,
     "hw.mainKeys": "no",
-    "hw.ramSize": 3072,
+    // With 4096, Android 17 closes apps for lack of memory, even the one under test. Android 7 does not
+    // start with 6144 on GitHub.
+    "hw.ramSize": device.memory,
     "image.sysdir.1": `${system}/`,
     showDeviceFrame: "no",
     "tag.id": image.split(";")[2].replace("_ps16k", ""),
@@ -121,13 +132,15 @@ const ready = () =>
   shell("getprop sys.boot_completed") === "1" &&
   shell("pm path android").startsWith("package:") &&
   /mCurrentFocus=Window/.test(shell("dumpsys window | grep mCurrentFocus"));
+/** Shows the emulator's own log, and leaves no emulator behind: a hung one would hold its port. */
+function giveUp(why) {
+  // It is a group of its own. One that hangs ends for no other signal.
+  if (ended === undefined) process.kill(-running.pid, "SIGKILL");
+  fail(`${readFileSync(log, "utf8").split("\n").slice(-40).join("\n")}\nThe emulator ${why}`);
+}
 while (!ready()) {
-  const late = Date.now() - started > LATEST;
-  if (ended !== undefined || late) {
-    if (late) running.kill();
-    const why = late ? `was not ready after ${LATEST / 60_000} minutes` : `ended with ${ended}`;
-    fail(`${readFileSync(log, "utf8").split("\n").slice(-40).join("\n")}\nThe emulator ${why}`);
-  }
+  if (ended !== undefined) giveUp(`ended with ${ended}`);
+  if (Date.now() - started > LATEST) giveUp(`was not ready after ${LATEST / 60_000} minutes`);
   await sleep(1000);
 }
 // A new emulator of Android 17 is in a dark mode of its own at first, and leaves it some time later.
@@ -135,6 +148,19 @@ while (!ready()) {
 shell("cmd uimode night no");
 // A box that says that another app has stopped would cover the app under test.
 shell("settings put global hide_error_dialogs 1");
+// Leaving the dark mode makes Android 17 build its navigation bar again. It is away for some seconds,
+// and an app opened then gets a screen without it, so its page is higher than in every later row.
+const bars = () =>
+  shell("dumpsys window | grep -E 'mCurrentFocus=|InsetsSource id=.*type=navigationBars'");
+let seen;
+let since;
+while (!seen || Date.now() - since < STEADY) {
+  if (Date.now() - started > LATEST)
+    giveUp(`did not show a steady screen in ${LATEST / 60_000} minutes. The last one: ${seen}`);
+  const now = bars();
+  if (now !== seen || now.includes("visible=false")) [seen, since] = [now, Date.now()];
+  await sleep(500);
+}
 console.log(
   `${serial}  ${name}, ${image}, ready in ${Math.round((Date.now() - started) / 1000)} s`,
 );

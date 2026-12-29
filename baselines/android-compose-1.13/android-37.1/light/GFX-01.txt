@@ -1,0 +1,103 @@
+root at 0,0 size 411.5x914.5
+  view at 0,0 size 411.5x914.5 style.backgroundColor="#fafafa" style.clip=true
+    view at 0,0 size 411.5x914.5 style.backgroundColor="#faf7f2" style.clip=true
+      view at 0,0 size 411.5x914.5
+        view at 0,0 size 411.5x88
+          image at 0,0 size 411.5x88 vector=[110 characters, 0113c32ed76f]
+          view at 0,24 size 411.5x64 style.clip=true
+            view at 8.5,12 size 40x40 style.borderRadius=20 style.clip=true
+              image at 8,8 size 24x24 vector=[156 characters, a808d2687d71]
+            text at 56.5,18 size 73x28 lineBreaks=[] text="GFX-01" style.color="#121212" style.fontSize=22 style.fontWeight=700 style.lineHeight=28
+        view at 0,88 size 411.5x802.5 scrollY=0 style.clip=true
+          view #GFX-01 at 24,0 size 363.5x1314
+            view at 0,16 size 233x24
+              text at 70,0 size 162.5x24 lineBreaks=[] text="Image from resources" style.color="#121212" style.fontSize=16 style.fontWeight=600 style.letterSpacing=0.2 style.lineHeight=24
+              view at 0,1 size 58x22 style.backgroundColor="#121212" style.borderRadius=6 style.clip=true
+                text at 8,3 size 42x16 lineBreaks=[] text="GFX-01" style.color="#ffffff" style.fontFamily="monospace" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            text at 0,44 size 363.5x32 lineBreaks=[60] text="Pictures that ship inside the app. The same PNG is used for every sample below, so only the option under test changes." style.color="#55504a" style.fontSize=12 style.letterSpacing=0.4 style.lineHeight=16
+            text at 0,96.5 size 156x16 lineBreaks=[] text="Three kinds of bundled image" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view at 0,114.5 size 312.5x116
+              view at 0,0 size 96x116
+                view #GFX-01-png at 0,0 size 96x96
+                  image at 0,16 size 96x64 style.clip=true
+                text at 36.5,100 size 23x16 lineBreaks=[] text="PNG" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 108,0 size 96x116
+                view #GFX-01-webp at 0,0 size 96x96
+                  image at 0,16 size 96x64 style.clip=true
+                text at 33,100 size 30x16 lineBreaks=[] text="WebP" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 216.5,0 size 96x116
+                view #GFX-01-vector at 0,0 size 96x96
+                  image at 12,12 size 72x72 vector=[174 characters, efb6b686ec15] style.clip=true
+                text at 5.5,100 size 85x16 lineBreaks=[] text="Vector drawable" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+            text at 0,238.5 size 363.5x32 lineBreaks=[71] text="Every ContentScale, in a square frame. The picture is wider than it is tall" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view at 0,272.5 size 312.5x373
+              view at 0,0 size 96x116
+                view #GFX-01-scale-fit at 0,0 size 96x96
+                  image at 0,0 size 96x96 style.borderColor="#d6d0c7" style.borderWidth=1 style.clip=true
+                text at 41.5,100 size 13.5x16 lineBreaks=[] text="Fit" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 108,0 size 96x116
+                view #GFX-01-scale-crop at 0,0 size 96x96
+                  image at 0,0 size 96x96 fit="cover" style.borderColor="#d6d0c7" style.borderWidth=1 style.clip=true
+                text at 36,100 size 25x16 lineBreaks=[] text="Crop" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 216.5,0 size 96x116
+                view #GFX-01-scale-fillbounds at 0,0 size 96x96
+                  image at 0,0 size 96x96 fit="fill" style.borderColor="#d6d0c7" style.borderWidth=1 style.clip=true
+                text at 20.5,100 size 55x16 lineBreaks=[] text="FillBounds" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 0,128.5 size 96x116
+                view #GFX-01-scale-fillwidth at 0,0 size 96x96
+                  image at 0,0 size 96x96 fit="cover" style.borderColor="#d6d0c7" style.borderWidth=1 style.clip=true
+                text at 25,100 size 46x16 lineBreaks=[] text="FillWidth" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 108,128.5 size 96x116
+                view #GFX-01-scale-fillheight at 0,0 size 96x96
+                  image at 0,0 size 96x96 fit="cover" style.borderColor="#d6d0c7" style.borderWidth=1 style.clip=true
+                text at 23,100 size 50.5x16 lineBreaks=[] text="FillHeight" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 216.5,128.5 size 96x116
+                view #GFX-01-scale-inside at 0,0 size 96x96
+                  image at 0,0 size 96x96 style.borderColor="#d6d0c7" style.borderWidth=1 style.clip=true
+                text at 32,100 size 32x16 lineBreaks=[] text="Inside" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 0,257 size 96x116
+                view #GFX-01-scale-none at 0,0 size 96x96
+                  image at 0,0 size 96x96 style.borderColor="#d6d0c7" style.borderWidth=1 style.clip=true
+                text at 34.5,100 size 27.5x16 lineBreaks=[] text="None" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+            text at 0,653.5 size 363.5x32 lineBreaks=[72] text="Inside and Fit differ only for a picture smaller than its frame: the 48 dp vector" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view at 0,687 size 204x116
+              view at 0,0 size 96x116
+                image at 0,0 size 96x96 vector=[174 characters, efb6b686ec15] style.borderColor="#d6d0c7" style.borderWidth=1 style.clip=true
+                text at 32,100 size 32x16 lineBreaks=[] text="Inside" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 108,0 size 96x116
+                image at 0,0 size 96x96 vector=[174 characters, efb6b686ec15] style.borderColor="#d6d0c7" style.borderWidth=1 style.clip=true
+                text at 41.5,100 size 13.5x16 lineBreaks=[] text="Fit" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+            text at 0,811.5 size 357.5x16 lineBreaks=[] text="Alignment: the 48 dp vector with ContentScale.None in a wide frame" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view at 0,829.5 size 284.5x48
+              view #GFX-01-alignment-topstart at 0,8 size 89x32 style.backgroundColor="#ece7df" style.borderRadius=10 style.clip=true
+                text at 16,6 size 57x20 lineBreaks=[] text="TopStart" style.color="#1e1c1a" style.fontWeight=600 style.letterSpacing=0.5 style.lineHeight=20
+              view #GFX-01-alignment-center at 97,8 size 76x32 style.borderColor="#d6d0c7" style.borderRadius=10 style.borderWidth=1 style.clip=true
+                text at 16,6 size 44x20 lineBreaks=[] text="Center" style.color="#55504a" style.fontWeight=600 style.letterSpacing=0.5 style.lineHeight=20
+              view #GFX-01-alignment-bottomend at 180.5,8 size 104x32 style.borderColor="#d6d0c7" style.borderRadius=10 style.borderWidth=1 style.clip=true
+                text at 16,6 size 72x20 lineBreaks=[] text="BottomEnd" style.color="#55504a" style.fontWeight=600 style.letterSpacing=0.5 style.lineHeight=20
+            image #GFX-01-aligned at 0,885.5 size 363.5x96 vector=[174 characters, efb6b686ec15] style.borderColor="#d6d0c7" style.borderWidth=1 style.clip=true
+            text at 0,989.5 size 30.5x16 lineBreaks=[] text="Alpha" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view at 0,1007 size 312.5x84
+              view at 0,0 size 96x84
+                image at 0,0 size 96x64 style.clip=true
+                text at 19,68 size 58.5x16 lineBreaks=[] text="alpha = 1.0" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 108,0 size 96x84
+                image at 0,0 size 96x64 style.clip=true
+                text at 19,68 size 58.5x16 lineBreaks=[] text="alpha = 0.6" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 216.5,0 size 96x84
+                image at 0,0 size 96x64 style.clip=true
+                text at 19,68 size 58.5x16 lineBreaks=[] text="alpha = 0.3" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+            text at 0,1099.5 size 56x16 lineBreaks=[] text="Color filter" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16
+            view at 0,1117.5 size 312.5x180.5
+              view at 0,0 size 96x84
+                image at 20,4 size 56x56 vector=[355 characters, f3fa7de80f29] style.clip=true
+                text at 7,68 size 82.5x16 lineBreaks=[] text="Tint on a vector" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 108,0 size 96x84
+                image at 0,0 size 96x64 style.clip=true
+                text at 13.5,68 size 68.5x16 lineBreaks=[] text="Tint, Multiply" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 216.5,0 size 96x84
+                image at 0,0 size 96x64 style.clip=true
+                text at 3.5,68 size 89.5x16 lineBreaks=[] text="Matrix: grayscale" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
+              view at 0,96.5 size 96x84
+                image at 0,0 size 96x64 style.clip=true
+                text at 26.5,68 size 42.5x16 lineBreaks=[] text="Lighting" style.color="#55504a" style.fontSize=11 style.fontWeight=500 style.letterSpacing=0.5 style.lineHeight=16 style.textAlign="center"
