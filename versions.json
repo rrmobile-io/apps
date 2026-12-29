@@ -6,12 +6,14 @@
     "android-24": {
       "image": "system-images;android-24;default",
       "size": "1080x2280",
-      "density": 440
+      "density": 440,
+      "memory": 3072
     },
     "android-37.1": {
       "image": "system-images;android-37.1;google_apis_playstore_ps16k",
       "size": "1080x2400",
-      "density": 420
+      "density": 420,
+      "memory": 6144
     }
   },
   "apps": {

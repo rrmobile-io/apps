@@ -117,9 +117,12 @@ jobs:
             sudo tee /etc/udev/rules.d/99-kvm.rules
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
+      # Each has a limit of its own: when the whole job runs out of time, no log of it is kept.
       - name: Start the emulator
+        timeout-minutes: 15
         run: node scripts/emulator.mjs "$DEVICE" --install
       - name: Open every row and compare
+        timeout-minutes: 25
         run: node scripts/run.mjs "$APP" --device emulator-5554
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: ${{ !cancelled() }}
