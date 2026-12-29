@@ -12,6 +12,9 @@ const LOGS = ["main", "system", "crash", "events"].flatMap((name) => ["-b", name
 const STARTS = 15_000;
 const sleep = (ms) => new Promise((done) => setTimeout(done, ms));
 
+/** Android closed the app because the emulator had no memory left, which is no fault of the app. */
+export const starved = (log, app) => log.includes(`lowmemorykiller: Kill '${app}' (`);
+
 /** Where the Android SDK may be, the most certain place first. */
 export const homes = () =>
   [

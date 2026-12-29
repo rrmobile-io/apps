@@ -9,7 +9,7 @@
 // row is the same.
 import { existsSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { android } from "./lib/android.mjs";
+import { android, starved } from "./lib/android.mjs";
 import { receiver } from "./lib/receiver.mjs";
 import {
   MODE,
@@ -142,7 +142,10 @@ async function take(row, time) {
 /** Keeps Android's log beside the recording: it is the only place that says why an app is gone. */
 function crashed(row, why) {
   mkdirSync(join(folder, row.id), { recursive: true });
-  writeFileSync(join(folder, row.id, "crash.txt"), device.log());
+  const log = device.log();
+  writeFileSync(join(folder, row.id, "crash.txt"), log);
+  if (starved(log, build.applicationId))
+    why = "Android closed the app because the emulator had no memory left";
   return { status: "crashed", why: `${why}. Its log is in ${row.id}/crash.txt` };
 }
 

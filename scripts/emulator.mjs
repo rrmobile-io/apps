@@ -17,6 +17,8 @@ import { fail, list, root } from "./lib/results.mjs";
 const LATEST = 8 * 60_000;
 /** How long the screen must stay as it is before an app is opened on it, in ms. */
 const STEADY = 10_000;
+/** The emulator's memory, in MB. With 4096, Android 17 closes apps for lack of it, even the one under test. */
+const MEMORY = 6144;
 const sleep = (ms) => new Promise((done) => setTimeout(done, ms));
 
 const { values, positionals } = parseArgs({
@@ -87,7 +89,7 @@ writeFileSync(
     "hw.lcd.height": height,
     "hw.lcd.width": width,
     "hw.mainKeys": "no",
-    "hw.ramSize": 3072,
+    "hw.ramSize": MEMORY,
     "image.sysdir.1": `${system}/`,
     showDeviceFrame: "no",
     "tag.id": image.split(";")[2].replace("_ps16k", ""),
